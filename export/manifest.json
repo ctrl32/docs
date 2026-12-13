@@ -65,7 +65,7 @@
       "section": "Hardware",
       "order": 6,
       "file": "Hardware/index.md",
-      "bytes": 9692
+      "bytes": 10691
     },
     {
       "slug": "modules",
@@ -73,7 +73,7 @@
       "section": "Hardware",
       "order": 7,
       "file": "Hardware/modules.md",
-      "bytes": 13964
+      "bytes": 13942
     },
     {
       "slug": "node",
@@ -2825,7 +2825,7 @@
       "section": "About",
       "order": 351,
       "file": "About/changelog.md",
-      "bytes": 132067
+      "bytes": 133435
     }
   ],
   "assets": [

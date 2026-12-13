@@ -126,7 +126,7 @@ the catalog boards built on it.
 | ESP32-S3-WROOM-1-N16R16VA | 16 MB (quad) | 16 MB (octal) | Standard |  |  |
 | ESP32-S3-WROOM-1-N16R2 | 16 MB (quad) | 2 MB (quad) | - |  | octal PSRAM only |
 | ESP32-S3-WROOM-1-N16R8 | 16 MB | 8 MB (octal) | Standard | ESP32-S3-DevKitC-1 (N16R8), MaTouch Lite ESP32-S3 3.95", Makerfabs Energy Meter, Waveshare ESP32-S3 Knob 1.8", inoHMI32, inoHMI43, stepHMI32.4, stepHMI32.5 |  |
-| ESP32-S3-WROOM-1-N8 | 8 MB (quad) | - | Standard | M5Stack Dial, M5Stack StamPLC, S3-DevKitC-1 WEBview setup |  |
+| ESP32-S3-WROOM-1-N8 | 8 MB (quad) | - | Standard | S3-DevKitC-1 WEBview setup |  |
 | ESP32-S3-WROOM-1-N8R2 | 8 MB (quad) | 2 MB (quad) | - |  | octal PSRAM only |
 | ESP32-S3-WROOM-1-N8R8 | 8 MB | 8 MB (octal) | Standard | Olimex ESP32-S3-DevKit-LiPo |  |
 | ESP32-S3-WROOM-1U-N16 | 16 MB (quad) | - | Standard |  | external antenna |
@@ -136,6 +136,7 @@ the catalog boards built on it.
 | ESP32-S3-WROOM-1U-N8 | 8 MB (quad) | - | Standard |  | external antenna |
 | ESP32-S3-WROOM-1U-N8R2 | 8 MB (quad) | 2 MB (quad) | - |  | octal PSRAM only; external antenna |
 | ESP32-S3-WROOM-1U-N8R8 | 8 MB (quad) | 8 MB (octal) | Standard |  | external antenna |
+| ESP32-S3FN8 | 8 MB (quad) | - | Standard | M5Stack Dial, M5Stack StamPLC |  |
 
 ### ESP32-P4
 
@@ -147,11 +148,11 @@ the catalog boards built on it.
 
 | Board | Chip | Display | Ethernet | WiFi | CAN | RS485 | Size | Phone viewers |
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|
-| Adafruit HUZZAH32 Feather | ESP32 | - | - | yes | yes | yes | on request | on request |
+| Adafruit HUZZAH32 Feather | ESP32 | - | - | yes | yes | yes | Compact | 2 |
 | DevKitC WEBview setup | ESP32 | - | - | yes | - | - | Compact | 2 |
-| ESP32-DevKitC V4 | ESP32 | - | - | yes | yes | yes | on request | on request |
+| ESP32-DevKitC V4 | ESP32 | - | - | yes | yes | yes | Compact | 2 |
 | ESP32-P4-NANO | ESP32-P4 | 800 x 1280 | yes | yes | - | - | Large | 2 |
-| ESP32-S3-DevKitC-1 (N16R8) | ESP32-S3 | - | - | yes | yes | yes | on request | on request |
+| ESP32-S3-DevKitC-1 (N16R8) | ESP32-S3 | - | - | yes | yes | yes | Standard | 2 |
 | inoCORE32-TM1.0 | ESP32-PICO-V3 | - | yes | yes | yes | yes | Standard | 2 |
 | inoCORE32-TM1.1 | ESP32-PICO-V3 | - | yes | yes | yes | yes | Standard | 2 |
 | inoCORE32-TM1.3 | ESP32-PICO-V3 | - | - | yes | - | - | on request | on request |
@@ -169,7 +170,7 @@ the catalog boards built on it.
 | LaskaKit ESP32-S3-DEVKit | ESP32-S3 | - | - | yes | - | - | Standard | 2 |
 | LaskaKit ESPlan | ESP32 | - | yes | yes | - | yes | Compact | 2 |
 | LaskaKit RoboBoard ESP32 | ESP32 | - | - | yes | - | - | Compact | 2 |
-| LilyGO T-CAN485 | ESP32 | - | - | yes | yes | yes | on request | on request |
+| LilyGO T-CAN485 | ESP32 | - | - | yes | yes | yes | Compact | 2 |
 | M5Stack Dial | ESP32-S3 | 240 x 240 | - | yes | - | - | Standard | 1 |
 | M5Stack StamPLC | ESP32-S3 | 240 x 135 | - | yes | yes | yes | Standard | 1 |
 | Makerfabs 8-Channel Button Controller | ESP32 | - | - | yes | - | - | Compact | 2 |
@@ -195,7 +196,7 @@ the catalog boards built on it.
 | S3 SSD1963 setup | ESP32-S3 | 480 x 272 | - | yes | - | - | Standard | 1 |
 | S3-DevKitC-1 WEBview setup | ESP32-S3 | - | - | yes | - | - | Standard | 2 |
 | Seeed reTerminal | Linux | 1280 x 720 | - | module | yes | yes | Linux | many |
-| SparkFun Thing Plus ESP32 | ESP32 | - | - | yes | yes | yes | on request | on request |
+| SparkFun Thing Plus ESP32 | ESP32 | - | - | yes | yes | yes | Compact | 2 |
 | ST 32F746GDISCOVERY | STM32F746 | 480 x 272 | yes | - | - | - | Standard | 2 |
 | ST STM32MP157C-DK2 | Linux | 480 x 800 | - | module | yes | yes | Linux | many |
 | stepCAN C6 module (reference) | esp32c6 | - | - | yes | yes | - | Compact | 2 |
@@ -203,7 +204,7 @@ the catalog boards built on it.
 | stepHMI32.5 | ESP32-S3 | 480 x 272 | - | yes | yes | yes | Standard | 2 |
 | stepHMI32.7 | ESP32-S3 | 800 x 480 | - | yes | yes | yes | on request | on request |
 | T-Display setup | ESP32 | 240 x 135 | - | yes | - | - | Compact | 1 |
-| TTGO T-Display | ESP32 | 240 x 135 | - | yes | yes | yes | on request | on request |
+| TTGO T-Display | ESP32 | 240 x 135 | - | yes | yes | yes | Compact | 1 |
 | Waveshare ESP32-S3 Knob 1.8" | ESP32-S3 | 360 x 360 | - | yes | - | - | Standard | 2 |
 
 Your own board: choose the module it carries, assign the pins, and the

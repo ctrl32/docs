@@ -8,6 +8,31 @@ Versions are plain numbers in the form `generation.feature.build`:
 the last field counts builds, the middle one grows with new
 capabilities, the first one practically never moves.
 
+## 1.14.000
+
+A new line: every device takes a new runtime (over the network or over
+USB, as always - [Download to the board](deploy.md)) before it accepts a
+project saved by this editor.
+
+- **Your own boards.** The board picker makes a board of your own: a
+  new one over a chip or module, or a copy of a catalog board with its
+  pins, buses, display and photo. Its file is edited in the editor and
+  checked when it is saved, exported as a `.hdw32` to hand on, imported
+  and deleted - all from the same window. Your boards are listed first
+  ([Your own board as a file](hardware.md)).
+- **Every board is one file.** The boards of the catalog are installed
+  as `.hdw32` files, the same kind you make and hand on yourself.
+- **A board takes the runtime of its chip.** No board has a runtime of
+  its own any more: a board says only whether it carries a display, and
+  takes the display or the headless runtime of its chip. A board without
+  a display now runs the headless runtime, with its larger program
+  limits. A device that changes from the display runtime to the headless
+  one takes it over USB once.
+- **Only the displays a chip can drive.** A project on a bare chip or
+  module is offered the displays that chip drives, named by their
+  controller and bus - a parallel or SPI display on an ESP32-S3, a
+  MIPI-DSI display on an ESP32-P4.
+
 ## 1.12.000
 
 A new line: every device takes a new runtime (over the network or over

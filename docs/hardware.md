@@ -56,15 +56,33 @@ know yet.
 
 ### Your own board as a file — `.hdw32`
 
-A board you designed can travel as one file: a `.hdw32` is a small
-package holding the board's description over a catalog module, plus a
-photo carrying the same name. *Import board…* in the board picker
-validates it at the door — an illegal pin assignment is refused with the
-reason, before anything is installed — and the board then appears in
-your catalog marked *(imported)*, usable like any other — the same
-way an EDS file brings a CANopen device in. The installer registers
-the extension, so double-clicking a `.hdw32` opens the import too.
-The project's own package format is described on
+Every board is one file: a `.hdw32` is a small package holding the
+board's description over its chip, plus a photo carrying the same name.
+The boards of the catalog are installed as such files, and a board you
+designed is one more of them. The board picker (*Add device*) has a
+button for each step:
+
+- **New board…** — an empty board built on the chip or module selected
+  in the list. You give it an id and a name, and its file opens for
+  editing.
+- **Save a copy…** — the selected catalog board as a board of your own,
+  with its pins, buses, display and photo. This is the way to start from
+  a board that is close to yours.
+- **Edit…** — the file of a board of your own: its chip, the `runtime`
+  word (`headless` for a board without a display, `display` for one
+  that carries a display), the buses it routes and its pins, one a line.
+  **Save** checks the whole file and refuses it with the reason — a pin
+  the chip does not have, one pin used twice — before anything is
+  written. A catalog board is read only; save a copy and edit that.
+- **Export…** — the selected board as a `.hdw32` file you can hand on.
+- **Import board…** — a `.hdw32` somebody handed you. It passes the same
+  check as a saved edit. The installer registers the extension, so
+  double-clicking a `.hdw32` opens the import too.
+- **Delete** — removes a board of your own.
+
+Your boards are listed first, under *Your boards*, and are used like any
+other. A board takes the runtime of its chip — there is nothing to build
+for a board of your own. The project's own package format is described on
 [Project format](project-format.md).
 
 Nobody ships hardware across half the world to get it supported: the
