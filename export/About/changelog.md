@@ -37,6 +37,10 @@ project saved by this editor.
   a display now runs the headless runtime, with its larger program
   limits. A device that changes from the display runtime to the headless
   one takes it over USB once.
+- **STM32F746 Discovery: download the project after the runtime.** After
+  the runtime update the board names itself by its chip until a project
+  saved by this editor is downloaded to it. Update the runtime, then
+  download the project.
 - **Only the displays a chip can drive.** A project on a bare chip or
   module is offered the displays that chip drives, named by their
   controller and bus - a parallel or SPI display on an ESP32-S3, a
