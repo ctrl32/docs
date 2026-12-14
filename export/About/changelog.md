@@ -17,6 +17,16 @@ Versions are plain numbers in the form `generation.feature.build`:
 the last field counts builds, the middle one grows with new
 capabilities, the first one practically never moves.
 
+## 1.14.002
+
+An editor release: no device takes a new runtime.
+
+- **A chip with a display lists its screens.** A project on a chip that
+  runs the display runtime shows the HMIview node in the tree again; on
+  the headless runtime the node stays away.
+- **The board page.** The display field says what to pick in full, and a
+  chip's card names its runtime version once.
+
 ## 1.14.001
 
 An editor release: no device takes a new runtime.
