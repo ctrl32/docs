@@ -8,6 +8,27 @@ Versions are plain numbers in the form `generation.feature.build`:
 the last field counts builds, the middle one grows with new
 capabilities, the first one practically never moves.
 
+## 1.14.001
+
+An editor release: no device takes a new runtime.
+
+- **Tables span the page.** Every table fills the width of its page or
+  dialog again; the pin table of a converter no longer changes its width
+  by itself.
+- **Properties follow the chip in front.** With two converters open, the
+  Properties panel shows a channel of the page in front.
+- **The declarations follow the project.** A chip or a variable renamed
+  on another page shows under its new name in an open variable list, and
+  the variables an added axis brings are listed there at once.
+- **The tree says what the device has.** A device on the headless runtime
+  lists no display and no cameras; the bus nodes carry no note; the
+  Libraries node lists the libraries the project carries.
+- **Displays by their controller.** A project on a bare chip picks its
+  display by controller, bus and size.
+- **The board picker follows its size.** The list and the card grow with
+  the dialog. A new board's file names the settings of a network chip.
+- **Bus pins.** A bus page says in red when its pins are not assigned.
+
 ## 1.14.000
 
 A new line: every device takes a new runtime (over the network or over
@@ -36,6 +57,32 @@ project saved by this editor.
   module is offered the displays that chip drives, named by their
   controller and bus - a parallel or SPI display on an ESP32-S3, a
   MIPI-DSI display on an ESP32-P4.
+
+## 1.13.001
+
+An editor release: no device takes a new runtime.
+
+- **One look.** Sections fold under one kind of heading, every table is
+  one kind of sheet, the fields of a page share one width, every dropdown
+  and checkbox is drawn the same quiet way.
+- **Online ends with the first edit.** A change made while online takes
+  the editor offline at once, so the picture never differs from what the
+  device runs.
+
+## 1.13.000
+
+A new line: every device takes a new runtime (over the network or over
+USB, as always - [Download to the board](deploy.md)) before it accepts a
+project saved by this editor.
+
+- **Raspberry Pi RP2350.** A runtime for the chip, with and without its
+  radio: the program and its tasks, the chip's pins, analog inputs, PWM,
+  encoders and LED strips, the chips on I2C and SPI, CAN and CANopen
+  through a controller on SPI, Modbus RTU and TCP, the S7 client, the
+  net32, MQTT (also over TLS), WEBview, recipes, retentive
+  variables, the clock and the runtime's own update over the network.
+- **A project file checks its own header.** A changed byte in the header
+  of a downloaded project is refused by the device.
 
 ## 1.12.000
 
