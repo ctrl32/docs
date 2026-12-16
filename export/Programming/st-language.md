@@ -178,6 +178,31 @@ with a diagnostic entry and the board keeps running — HMI, WEBview,
 communication and the other logic are untouched. The fault stays until
 a new pack or a restart.
 
+## Arrays
+
+A program or a function block declares a list of values of one type:
+
+```iecst
+VAR
+    cut : ARRAY[1..60] OF REAL;
+    i   : INT;
+    sum : REAL;
+END_VAR
+
+sum := 0.0;
+FOR i := 1 TO 60 DO
+    sum := sum + cut[i];
+END_FOR;
+```
+
+One dimension, bounds written as numbers, 1 to 1024 elements of `BOOL`,
+`INT`, `DINT`, `REAL` or `TIME`. The elements start at zero and keep
+their values between cycles; every instance of a function block has its
+own. An array is a `VAR` — not an input or an output of a block — and
+an element is always named with its index, which is an integer. An
+index outside the bounds FAULTS the program with "array index out of
+range" and never writes into another variable.
+
 ## Strings — bounded STRING(N)
 
 A string variable declares its capacity: `s : STRING(32);`. The

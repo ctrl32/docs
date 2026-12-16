@@ -8,6 +8,24 @@ Versions are plain numbers in the form `generation.feature.build`:
 the last field counts builds, the middle one grows with new
 capabilities, the first one practically never moves.
 
+## 1.15.000
+
+A new line: every device takes a new runtime (over the network or over
+USB, as always - [Download to the board](deploy.md)) before it accepts a
+project saved by this editor.
+
+- **A larger ESP32-P4.** A project on an ESP32-P4 carries 32 programs,
+  256 kB of program, 4096 program blocks, 256 screens, 8 drive axes and
+  32 trend traces, with 128 kB of memory for block instances
+  ([Hardware catalog](modules.md)).
+- **Arrays in Structured Text.** A program or a function block declares
+  `ARRAY[1..60] OF REAL` and reads or writes an element by its index;
+  an index outside the bounds stops the program instead of writing
+  elsewhere ([Structured Text](st-language.md)).
+- **A button's caption follows its style.** A button draws its caption
+  in the font of its style or in the font set on the button itself. A
+  project saved by an older editor keeps the look it had.
+
 ## 1.14.002
 
 An editor release: no device takes a new runtime.
@@ -483,7 +501,7 @@ project saved by this editor, and the editor grows the round below.
   keys, Enter and Escape do the same.
 - **Round screens**: a panel whose glass is round is drawn round in the
   editor and in WEBview. Two round knob panels join the hardware catalog
-  ([Supported hardware](modules.md)) - the **M5Stack Dial** and the
+  ([Hardware catalog](modules.md)) - the **M5Stack Dial** and the
   **Waveshare ESP32-S3 Knob 1.8"** - with a knob example project; their
   pin maps come from the manufacturers' documentation and wait for a
   bench check.
@@ -524,7 +542,7 @@ USB, as always - [Download to the board](deploy.md)), and the editor
 grows the round below.
 
 - **Two Makerfabs MaTouch panels join the hardware catalog**
-  ([Supported hardware](modules.md)): the **MaTouch ESP32-P4 7"** - a
+  ([Hardware catalog](modules.md)): the **MaTouch ESP32-P4 7"** - a
   1024 x 600 MIPI-DSI glass with capacitive touch, ethernet and WiFi 6 -
   and the **MaTouch Lite ESP32-S3 3.95"** - a 480 x 320 SPI glass with
   resistive touch. Each comes with its example project, and every bus

@@ -41,10 +41,11 @@ screens to a phone either way.
 | Variables | 128 | 512 | 4096 | 20480 |
 | Alarms | 32 | 128 | 512 | 4096 |
 | Widgets per screen | 64 | 64 | 256 | 1024 |
-| Program blocks | 128 | 512, 1024 headless | 512, 1024 headless | 40960 |
-| Drive axes | 1 | 4 | 4 | 64 |
-| Screens | 32 | 32 | 32 | 1024 |
-| Trend traces | 4 | 4, 8 on ESP32-S3 | 8 | 32 |
+| Program blocks | 128 | 512, 1024 headless | 4096 | 40960 |
+| Programs | 8 | 8 | 32 | 128 |
+| Drive axes | 1 | 4 | 8 | 64 |
+| Screens | 32 | 32 | 256 | 1024 |
+| Trend traces | 4 | 4, 8 on ESP32-S3 | 32 | 32 |
 | Phone viewers at once | 1 with a display, 2 headless | 2 | 2 | many |
 | Network | Ethernet, WiFi when memory allows | Ethernet and WiFi | Ethernet and WiFi | Ethernet and WiFi |
 | Recipes | 4 definitions, 8 sets each | 8 definitions, 64 sets each | 8 definitions, 64 sets each | 8 definitions, 64 sets each |
