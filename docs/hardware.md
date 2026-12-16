@@ -54,6 +54,37 @@ board imported from a `.hdw32` file (below) is offered in the list too —
 that is the way to describe a display controller the catalog does not
 know yet.
 
+**A MIPI-DSI panel of your own.** On a chip with a DSI output (the
+ESP32-P4) the display field also offers **Own MIPI-DSI panel**. The panel
+is then described in the project itself:
+
+| Field | What it is |
+|:---|:---|
+| **Known panel** | fills every field below from a panel the editor knows: Waveshare 7-DSI-TOUCH-A (ILI9881C, 720x1280), JD9365 10.1", JD9165 7", ILI9881C 10.1", EK79007 7" |
+| **Controller** | the name you give the panel |
+| **Glass size** | width and height in pixels, as the panel scans |
+| **Data lanes** | 1 or 2 |
+| **Lane rate** | the bit rate of one lane, 80 to 1500 Mbps |
+| **Pixel clock** | in MHz |
+| **Horizontal / Vertical** | sync width, back porch, front porch |
+| **Backlight** | whether its pin lights the panel high or low |
+| **Init sequence** | the commands the controller takes after reset |
+| **DSI_RST, TFT_BL, TOUCH_...** | the reset, backlight and touch pins of your board |
+
+The **init sequence** is edited as text, one command a line: hex bytes,
+the command first, and `delay 120` at the end of a line to wait that many
+milliseconds after it. A line of a panel maker's table —
+`{0x11, (uint8_t[]){0x00}, 1, 120},` — is taken as it is, so a sequence
+from a datasheet or a vendor's example is pasted whole. The sequence ends
+with sleep out (`11`) and display on (`29`); the pixel format command
+(`3A`) says `55`, 16-bit colour. The numbers of the bus and the timing
+come from the panel's datasheet.
+
+At start the device prints the panel's ID and the number of commands it
+sent on its console. A Waveshare DSI display is powered and reset through
+its adapter on the touch I2C lines — assign `TOUCH_SDA` and `TOUCH_SCL`
+and the device does that by itself.
+
 ### Your own board as a file — `.hdw32`
 
 Every board is one file: a `.hdw32` is a small package holding the

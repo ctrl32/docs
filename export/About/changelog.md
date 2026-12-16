@@ -17,6 +17,21 @@ Versions are plain numbers in the form `generation.feature.build`:
 the last field counts builds, the middle one grows with new
 capabilities, the first one practically never moves.
 
+## 1.16.000
+
+A new line: every device takes a new runtime (over the network or over
+USB, as always - [Download to the board](/docs/deployment/deploy/)) before it accepts a
+project saved by this editor.
+
+- **A MIPI-DSI panel of your own.** A project on an ESP32-P4 chip sets
+  its own DSI panel on the board page: the lanes, the lane rate, the
+  pixel clock, the timing, the backlight and the controller's init
+  sequence, typed or pasted as a panel maker's table. Known panels fill
+  the fields at once - the Waveshare 7-DSI-TOUCH-A among them
+  ([Hardware](/docs/hardware/)).
+- **Tall screens in the editor.** A portrait screen over 960 pixels
+  high is drawn on the canvas.
+
 ## 1.15.000
 
 A new line: every device takes a new runtime (over the network or over
