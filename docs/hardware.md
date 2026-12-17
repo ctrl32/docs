@@ -40,34 +40,41 @@ On a module the *Visualization* tick of the New project wizard decides
 the runtime: with a display, or the headless one with the bigger program
 limits. A catalog board's type comes from the catalog.
 
-**Your own board with a display.** On a module the display is yours to
-declare, on the board tab's **Glass** card:
+**Your own board with a display.** On a chip or a module the display is
+yours to declare, in two rows of the board page:
 
-- the **catalog board that carries the same display controller** — its
-  initialisation and touch calibration are reused,
-- the **size as mounted**,
-- the **display and touch pins** of your board, picked from the module's
-  free pins.
+- **Display** - the name you give the display,
+- **Controller** - the list of display controllers, each with its bus and
+  size. Picking one sets the size of the project's screens to that
+  display; the first row of the list means no display.
 
-Until every required pin is set, the build says which one is missing. A
-board imported from a `.hdw32` file (below) is offered in the list too —
-that is the way to describe a display controller the catalog does not
-know yet.
+Under them come the **display size** and the **display and touch pins**
+of your board, picked from the chip's free pins. Until every required
+pin is set, the build says which one is missing. A board imported from a
+`.hdw32` file (below) adds its controller to the list - that is the way
+to describe a display controller the catalog does not know yet.
+
+A catalog board that carries a display shows the same rows greyed: its
+name, controller, size, touch controller and the pins the display sits
+on. They are the board's and cannot be changed.
 
 **A MIPI-DSI panel of your own.** On a chip with a DSI output (the
-ESP32-P4) the display field also offers **Own MIPI-DSI panel**. The panel
-is then described in the project itself:
+ESP32-P4) the controller list carries the MIPI-DSI controllers the editor
+knows - ILI9881C, JD9365, JD9165, EK79007 - and, last, **Own MIPI-DSI
+panel**. A known controller fills every field below and names the
+display; the fields stay yours to change:
 
 | Field | What it is |
 |:---|:---|
-| **Known panel** | fills every field below from a panel the editor knows: Waveshare 7-DSI-TOUCH-A (ILI9881C, 720x1280), JD9365 10.1", JD9165 7", ILI9881C 10.1", EK79007 7" |
-| **Controller** | the name you give the panel |
-| **Glass size** | width and height in pixels, as the panel scans |
+| **Controller name** | the name of the panel's controller |
+| **Display size** | width and height in pixels, as the panel scans |
 | **Data lanes** | 1 or 2 |
 | **Lane rate** | the bit rate of one lane, 80 to 1500 Mbps |
 | **Pixel clock** | in MHz |
 | **Horizontal / Vertical** | sync width, back porch, front porch |
 | **Backlight** | whether its pin lights the panel high or low |
+| **Touch controller** | the chip that reads the glass, or *no touch* - the list is under [Touch controllers](#touch-controllers) |
+| **Touch axes** | *swap X and Y*, *mirror X*, *mirror Y* - how the touch lies on the glass |
 | **Init sequence** | the commands the controller takes after reset |
 | **DSI_RST, TFT_BL, TOUCH_...** | the reset, backlight and touch pins of your board |
 
@@ -84,6 +91,38 @@ At start the device prints the panel's ID and the number of commands it
 sent on its console. A Waveshare DSI display is powered and reset through
 its adapter on the touch I2C lines — assign `TOUCH_SDA` and `TOUCH_SCL`
 and the device does that by itself.
+
+### Touch controllers
+
+The touch controller is named where the display is described: in the
+**Touch controller** field of a panel of your own, or as `touch: { type: }`
+in a board file. Every controller works on every ESP32 chip that carries
+a display.
+
+| Controller | Name in a board file | Kind | Wired on |
+|:---|:---|:---|:---|
+| GT911, GT9271 | `gt911` | capacitive | I2C: `TOUCH_SDA`, `TOUCH_SCL`; `TOUCH_RST` where the board wires it |
+| FT5x06, FT6x36 | `ft5x06` | capacitive | I2C; `TOUCH_RST` and `TOUCH_WAKE` where wired |
+| CST816 | `cst816` | capacitive | I2C; `TOUCH_RST` |
+| CST328 | `cst328` | capacitive | I2C |
+| CST226 | `cst226` | capacitive | I2C |
+| NS2009 | `ns2009` | resistive | I2C |
+| TSC2007 | `tsc2007` | resistive | I2C, any of its four addresses |
+| XPT2046 | `xpt2046` | resistive | four lines of its own: `TOUCH_SCLK`, `TOUCH_MOSI`, `TOUCH_MISO`, `TOUCH_CS` |
+| none | `none` | | |
+
+An **XPT2046** is wired on four pins that carry nothing else - not the
+display's SPI lines and not a bus of the project. Where a module shares
+them with the display on its connector, run the touch lines to pins of
+their own.
+
+A **resistive** film is calibrated by two numbers per axis in the board
+file - `raw_min: [x, y]` and `raw_max: [x, y]`, the readings at the two
+corners of the glass - and `swap_xy`, `inv_x`, `inv_y` say how the film
+lies. A **capacitive** controller reports in pixels; `raw_max` is needed
+only where its own frame is not the glass's. At start the device prints
+on its console which controller answered and at which address, or that
+it did not.
 
 ### Your own board as a file — `.hdw32`
 
@@ -142,6 +181,22 @@ The **classic ESP32** has one thing the S3 does not: an **ethernet MAC**.
 For a board that must sit on a wired network without an extra chip, this
 is the reason to pick it.
 
+The ethernet chip of a board is named in its file as `ethernet: { type: }`:
+
+| Chip | Name in a board file | Beside |
+|:---|:---|:---|
+| IP101 | `ip101` | a chip with an ethernet MAC (ESP32, ESP32-P4) |
+| LAN8710, LAN8720 | `lan8710`, `lan8720` | a chip with an ethernet MAC |
+| DP83848 | `dp83848` | a chip with an ethernet MAC |
+| KSZ8041, KSZ8081, KSZ8091 | `ksz80xx` | a chip with an ethernet MAC |
+| RTL8201 | `rtl8201` | a chip with an ethernet MAC |
+| any other PHY with the standard registers | `generic` | a chip with an ethernet MAC |
+| W5500 | `w5500` | any ESP32 chip, over SPI |
+| CH390 (H, D) | `ch390` | any ESP32 chip, over SPI |
+| DM9051 | `dm9051` | ESP32-S3 and ESP32-P4, over SPI |
+| KSZ8851SNL | `ksz8851snl` | ESP32-S3 and ESP32-P4, over SPI |
+| W6300 | `w6300` | RP2350, over SPI |
+
 !!! tip "Memory suffixes are worth reading"
     `N16R8` means 16 MB flash and 8 MB PSRAM; `N4` means 4 MB flash and
     no PSRAM. More flash means room for screens and fonts; PSRAM means
@@ -159,7 +214,7 @@ silicon. This is the table to check before choosing:
 |:---|:---:|:---:|:---:|:---:|:---:|
 | Display | SPI panels | SPI panels | parallel bus, up to 7" | MIPI DSI, 10.1" | on-chip LTDC |
 | WiFi | yes | yes | yes | via C6 companion | — |
-| Ethernet | on-chip MAC | on-chip MAC | W5500 over SPI | on-chip | on-chip |
+| Ethernet | on-chip MAC | on-chip MAC | W5500, CH390, DM9051 or KSZ8851SNL over SPI | on-chip | on-chip |
 | CAN / CANopen | yes | yes | yes | yes | yes |
 | RS485 / Modbus RTU | yes | yes | yes | yes | — (the Discovery board has no RS485 transceiver) |
 | Modbus TCP | yes | yes | yes | yes | yes |

@@ -8,6 +8,30 @@ Versions are plain numbers in the form `generation.feature.build`:
 the last field counts builds, the middle one grows with new
 capabilities, the first one practically never moves.
 
+## 1.17.000
+
+A new line: every device takes a new runtime (over the network or over
+USB, as always - [Download to the board](deploy.md)) before it accepts a
+project saved by this editor.
+
+- **Every touch controller on every ESP32.** GT911, FT5x06, CST816,
+  CST328, CST226, NS2009, TSC2007 and XPT2046 are named in the project or
+  in the board file and work on every ESP32 chip that carries a display
+  ([Hardware](hardware.md#touch-controllers)).
+- **More ethernet chips.** CH390, DM9051 and KSZ8851SNL over SPI beside
+  the W5500, and DP83848, KSZ80xx and RTL8201 beside a chip with an
+  ethernet MAC.
+- **The display of a chip in two rows.** The board page shows the
+  display's name and one list of controllers; picking a controller sets
+  the size of the project's screens. The display and touch pins are
+  picked from the chip's free pins. A board that carries a display shows
+  its settings greyed.
+- **Live values in the declarations.** Online, the declaration text shows
+  the value of every variable, also where one line declares several.
+- **Motion on a CAN velocity drive.** A halt, a stop or a new move ends a
+  positioning move in progress; `MC_SetPosition` shifts the position the
+  drive reports.
+
 ## 1.16.000
 
 A new line: every device takes a new runtime (over the network or over
