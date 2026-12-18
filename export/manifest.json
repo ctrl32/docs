@@ -65,7 +65,7 @@
       "section": "Hardware",
       "order": 6,
       "file": "Hardware/index.md",
-      "bytes": 15346
+      "bytes": 15916
     },
     {
       "slug": "modules",
@@ -761,7 +761,7 @@
       "section": "Function blocks",
       "order": 93,
       "file": "Function blocks/mc-power.md",
-      "bytes": 2859
+      "bytes": 2827
     },
     {
       "slug": "mc-reset",
@@ -769,7 +769,7 @@
       "section": "Function blocks",
       "order": 94,
       "file": "Function blocks/mc-reset.md",
-      "bytes": 2304
+      "bytes": 2272
     },
     {
       "slug": "mc-readstatus",
@@ -777,7 +777,7 @@
       "section": "Function blocks",
       "order": 95,
       "file": "Function blocks/mc-readstatus.md",
-      "bytes": 3311
+      "bytes": 3247
     },
     {
       "slug": "mc-readaxiserror",
@@ -785,7 +785,7 @@
       "section": "Function blocks",
       "order": 96,
       "file": "Function blocks/mc-readaxiserror.md",
-      "bytes": 2257
+      "bytes": 2221
     },
     {
       "slug": "mc-movevelocity",
@@ -793,7 +793,7 @@
       "section": "Function blocks",
       "order": 97,
       "file": "Function blocks/mc-movevelocity.md",
-      "bytes": 4680
+      "bytes": 4640
     },
     {
       "slug": "mc-halt",
@@ -801,7 +801,7 @@
       "section": "Function blocks",
       "order": 98,
       "file": "Function blocks/mc-halt.md",
-      "bytes": 3395
+      "bytes": 3355
     },
     {
       "slug": "mc-stop",
@@ -809,7 +809,7 @@
       "section": "Function blocks",
       "order": 99,
       "file": "Function blocks/mc-stop.md",
-      "bytes": 3171
+      "bytes": 3131
     },
     {
       "slug": "mc-moveabsolute",
@@ -817,7 +817,7 @@
       "section": "Function blocks",
       "order": 100,
       "file": "Function blocks/mc-moveabsolute.md",
-      "bytes": 5237
+      "bytes": 5197
     },
     {
       "slug": "mc-moverelative",
@@ -825,7 +825,7 @@
       "section": "Function blocks",
       "order": 101,
       "file": "Function blocks/mc-moverelative.md",
-      "bytes": 4528
+      "bytes": 4488
     },
     {
       "slug": "mc-moveadditive",
@@ -833,7 +833,7 @@
       "section": "Function blocks",
       "order": 102,
       "file": "Function blocks/mc-moveadditive.md",
-      "bytes": 4331
+      "bytes": 4291
     },
     {
       "slug": "mc-home",
@@ -841,7 +841,7 @@
       "section": "Function blocks",
       "order": 103,
       "file": "Function blocks/mc-home.md",
-      "bytes": 3474
+      "bytes": 3434
     },
     {
       "slug": "mc-setposition",
@@ -849,7 +849,7 @@
       "section": "Function blocks",
       "order": 104,
       "file": "Function blocks/mc-setposition.md",
-      "bytes": 2850
+      "bytes": 2818
     },
     {
       "slug": "mc-setoverride",
@@ -857,7 +857,7 @@
       "section": "Function blocks",
       "order": 105,
       "file": "Function blocks/mc-setoverride.md",
-      "bytes": 2491
+      "bytes": 2459
     },
     {
       "slug": "mc-readactualposition",
@@ -865,7 +865,7 @@
       "section": "Function blocks",
       "order": 106,
       "file": "Function blocks/mc-readactualposition.md",
-      "bytes": 2447
+      "bytes": 2411
     },
     {
       "slug": "mc-readactualvelocity",
@@ -873,7 +873,7 @@
       "section": "Function blocks",
       "order": 107,
       "file": "Function blocks/mc-readactualvelocity.md",
-      "bytes": 2275
+      "bytes": 2239
     },
     {
       "slug": "mc-readactualtorque",
@@ -881,7 +881,7 @@
       "section": "Function blocks",
       "order": 108,
       "file": "Function blocks/mc-readactualtorque.md",
-      "bytes": 2137
+      "bytes": 2101
     },
     {
       "slug": "mc-readmotionstate",
@@ -889,7 +889,7 @@
       "section": "Function blocks",
       "order": 109,
       "file": "Function blocks/mc-readmotionstate.md",
-      "bytes": 3062
+      "bytes": 3010
     },
     {
       "slug": "mc-readaxisinfo",
@@ -897,7 +897,7 @@
       "section": "Function blocks",
       "order": 110,
       "file": "Function blocks/mc-readaxisinfo.md",
-      "bytes": 3221
+      "bytes": 3153
     },
     {
       "slug": "mc-readparameter",
@@ -905,7 +905,7 @@
       "section": "Function blocks",
       "order": 111,
       "file": "Function blocks/mc-readparameter.md",
-      "bytes": 2743
+      "bytes": 2707
     },
     {
       "slug": "mc-readboolparameter",
@@ -913,7 +913,7 @@
       "section": "Function blocks",
       "order": 112,
       "file": "Function blocks/mc-readboolparameter.md",
-      "bytes": 2550
+      "bytes": 2514
     },
     {
       "slug": "mc-writeparameter",
@@ -921,7 +921,7 @@
       "section": "Function blocks",
       "order": 113,
       "file": "Function blocks/mc-writeparameter.md",
-      "bytes": 3222
+      "bytes": 3190
     },
     {
       "slug": "mc-writeboolparameter",
@@ -929,7 +929,7 @@
       "section": "Function blocks",
       "order": 114,
       "file": "Function blocks/mc-writeboolparameter.md",
-      "bytes": 3056
+      "bytes": 3024
     },
     {
       "slug": "mc-movecontinuousabsolute",
@@ -937,7 +937,7 @@
       "section": "Function blocks",
       "order": 115,
       "file": "Function blocks/mc-movecontinuousabsolute.md",
-      "bytes": 5153
+      "bytes": 5113
     },
     {
       "slug": "mc-movecontinuousrelative",
@@ -945,7 +945,7 @@
       "section": "Function blocks",
       "order": 116,
       "file": "Function blocks/mc-movecontinuousrelative.md",
-      "bytes": 4655
+      "bytes": 4615
     },
     {
       "slug": "mc-movesuperimposed",
@@ -953,7 +953,7 @@
       "section": "Function blocks",
       "order": 117,
       "file": "Function blocks/mc-movesuperimposed.md",
-      "bytes": 4422
+      "bytes": 4378
     },
     {
       "slug": "mc-haltsuperimposed",
@@ -961,7 +961,7 @@
       "section": "Function blocks",
       "order": 118,
       "file": "Function blocks/mc-haltsuperimposed.md",
-      "bytes": 3055
+      "bytes": 3015
     },
     {
       "slug": "mc-positionprofile",
@@ -969,7 +969,7 @@
       "section": "Function blocks",
       "order": 119,
       "file": "Function blocks/mc-positionprofile.md",
-      "bytes": 4536
+      "bytes": 4496
     },
     {
       "slug": "mc-velocityprofile",
@@ -977,7 +977,7 @@
       "section": "Function blocks",
       "order": 120,
       "file": "Function blocks/mc-velocityprofile.md",
-      "bytes": 4225
+      "bytes": 4185
     },
     {
       "slug": "mc-accelerationprofile",
@@ -985,7 +985,7 @@
       "section": "Function blocks",
       "order": 121,
       "file": "Function blocks/mc-accelerationprofile.md",
-      "bytes": 4240
+      "bytes": 4200
     },
     {
       "slug": "mc-camtableselect",
@@ -993,7 +993,7 @@
       "section": "Function blocks",
       "order": 122,
       "file": "Function blocks/mc-camtableselect.md",
-      "bytes": 3362
+      "bytes": 3326
     },
     {
       "slug": "mc-camin",
@@ -1001,7 +1001,7 @@
       "section": "Function blocks",
       "order": 123,
       "file": "Function blocks/mc-camin.md",
-      "bytes": 5872
+      "bytes": 5828
     },
     {
       "slug": "mc-camout",
@@ -1009,7 +1009,7 @@
       "section": "Function blocks",
       "order": 124,
       "file": "Function blocks/mc-camout.md",
-      "bytes": 2476
+      "bytes": 2444
     },
     {
       "slug": "mc-gearin",
@@ -1017,7 +1017,7 @@
       "section": "Function blocks",
       "order": 125,
       "file": "Function blocks/mc-gearin.md",
-      "bytes": 6919
+      "bytes": 6875
     },
     {
       "slug": "mc-gearout",
@@ -1025,7 +1025,7 @@
       "section": "Function blocks",
       "order": 126,
       "file": "Function blocks/mc-gearout.md",
-      "bytes": 2649
+      "bytes": 2617
     },
     {
       "slug": "mc-gearinpos",
@@ -1033,7 +1033,7 @@
       "section": "Function blocks",
       "order": 127,
       "file": "Function blocks/mc-gearinpos.md",
-      "bytes": 6875
+      "bytes": 6827
     },
     {
       "slug": "mc-phasingabsolute",
@@ -1041,7 +1041,7 @@
       "section": "Function blocks",
       "order": 128,
       "file": "Function blocks/mc-phasingabsolute.md",
-      "bytes": 4561
+      "bytes": 4521
     },
     {
       "slug": "mc-phasingrelative",
@@ -1049,7 +1049,7 @@
       "section": "Function blocks",
       "order": 129,
       "file": "Function blocks/mc-phasingrelative.md",
-      "bytes": 4193
+      "bytes": 4153
     },
     {
       "slug": "mc-combineaxes",
@@ -1057,7 +1057,7 @@
       "section": "Function blocks",
       "order": 130,
       "file": "Function blocks/mc-combineaxes.md",
-      "bytes": 5439
+      "bytes": 5399
     },
     {
       "slug": "mc-settorquelimit",
@@ -1065,7 +1065,7 @@
       "section": "Function blocks",
       "order": 131,
       "file": "Function blocks/mc-settorquelimit.md",
-      "bytes": 2823
+      "bytes": 2791
     },
     {
       "slug": "mc-torquecontrol",
@@ -1073,7 +1073,7 @@
       "section": "Function blocks",
       "order": 132,
       "file": "Function blocks/mc-torquecontrol.md",
-      "bytes": 4840
+      "bytes": 4800
     },
     {
       "slug": "mc-torqueff",
@@ -1081,7 +1081,7 @@
       "section": "Function blocks",
       "order": 133,
       "file": "Function blocks/mc-torqueff.md",
-      "bytes": 3300
+      "bytes": 3264
     },
     {
       "slug": "mc-touchprobe",
@@ -1089,7 +1089,7 @@
       "section": "Function blocks",
       "order": 134,
       "file": "Function blocks/mc-touchprobe.md",
-      "bytes": 3434
+      "bytes": 3394
     },
     {
       "slug": "mc-aborttrigger",
@@ -1097,7 +1097,7 @@
       "section": "Function blocks",
       "order": 135,
       "file": "Function blocks/mc-aborttrigger.md",
-      "bytes": 2285
+      "bytes": 2253
     },
     {
       "slug": "mc-digitalcamswitch",
@@ -1105,7 +1105,7 @@
       "section": "Function blocks",
       "order": 136,
       "file": "Function blocks/mc-digitalcamswitch.md",
-      "bytes": 3283
+      "bytes": 3247
     },
     {
       "slug": "mc-readdigitalinput",
@@ -1113,7 +1113,7 @@
       "section": "Function blocks",
       "order": 137,
       "file": "Function blocks/mc-readdigitalinput.md",
-      "bytes": 2669
+      "bytes": 2633
     },
     {
       "slug": "mc-readdigitaloutput",
@@ -1121,7 +1121,7 @@
       "section": "Function blocks",
       "order": 138,
       "file": "Function blocks/mc-readdigitaloutput.md",
-      "bytes": 2508
+      "bytes": 2472
     },
     {
       "slug": "mc-writedigitaloutput",
@@ -1129,7 +1129,7 @@
       "section": "Function blocks",
       "order": 139,
       "file": "Function blocks/mc-writedigitaloutput.md",
-      "bytes": 3066
+      "bytes": 3034
     },
     {
       "slug": "blocks-can",
@@ -1169,7 +1169,7 @@
       "section": "Function blocks",
       "order": 144,
       "file": "Function blocks/fb-ton.md",
-      "bytes": 2769
+      "bytes": 2745
     },
     {
       "slug": "fb-tof",
@@ -1177,7 +1177,7 @@
       "section": "Function blocks",
       "order": 145,
       "file": "Function blocks/fb-tof.md",
-      "bytes": 2214
+      "bytes": 2190
     },
     {
       "slug": "fb-tp",
@@ -1185,7 +1185,7 @@
       "section": "Function blocks",
       "order": 146,
       "file": "Function blocks/fb-tp.md",
-      "bytes": 2214
+      "bytes": 2190
     },
     {
       "slug": "fb-blink",
@@ -1193,7 +1193,7 @@
       "section": "Function blocks",
       "order": 147,
       "file": "Function blocks/fb-blink.md",
-      "bytes": 2428
+      "bytes": 2404
     },
     {
       "slug": "fb-ctu",
@@ -1201,7 +1201,7 @@
       "section": "Function blocks",
       "order": 148,
       "file": "Function blocks/fb-ctu.md",
-      "bytes": 3155
+      "bytes": 3131
     },
     {
       "slug": "fb-ctd",
@@ -1209,7 +1209,7 @@
       "section": "Function blocks",
       "order": 149,
       "file": "Function blocks/fb-ctd.md",
-      "bytes": 2544
+      "bytes": 2520
     },
     {
       "slug": "fb-r_trig",
@@ -1217,7 +1217,7 @@
       "section": "Function blocks",
       "order": 150,
       "file": "Function blocks/fb-r_trig.md",
-      "bytes": 1418
+      "bytes": 1398
     },
     {
       "slug": "fb-f_trig",
@@ -1225,7 +1225,7 @@
       "section": "Function blocks",
       "order": 151,
       "file": "Function blocks/fb-f_trig.md",
-      "bytes": 1342
+      "bytes": 1322
     },
     {
       "slug": "fb-sr",
@@ -1233,7 +1233,7 @@
       "section": "Function blocks",
       "order": 152,
       "file": "Function blocks/fb-sr.md",
-      "bytes": 2085
+      "bytes": 2065
     },
     {
       "slug": "fb-rs",
@@ -1241,7 +1241,7 @@
       "section": "Function blocks",
       "order": 153,
       "file": "Function blocks/fb-rs.md",
-      "bytes": 1980
+      "bytes": 1960
     },
     {
       "slug": "fb-and",
@@ -1249,7 +1249,7 @@
       "section": "Function blocks",
       "order": 154,
       "file": "Function blocks/fb-and.md",
-      "bytes": 1760
+      "bytes": 1756
     },
     {
       "slug": "fb-or",
@@ -1257,7 +1257,7 @@
       "section": "Function blocks",
       "order": 155,
       "file": "Function blocks/fb-or.md",
-      "bytes": 1563
+      "bytes": 1559
     },
     {
       "slug": "fb-xor",
@@ -1265,7 +1265,7 @@
       "section": "Function blocks",
       "order": 156,
       "file": "Function blocks/fb-xor.md",
-      "bytes": 1745
+      "bytes": 1741
     },
     {
       "slug": "fb-not",
@@ -1273,7 +1273,7 @@
       "section": "Function blocks",
       "order": 157,
       "file": "Function blocks/fb-not.md",
-      "bytes": 1490
+      "bytes": 1486
     },
     {
       "slug": "fb-add",
@@ -1281,7 +1281,7 @@
       "section": "Function blocks",
       "order": 158,
       "file": "Function blocks/fb-add.md",
-      "bytes": 2441
+      "bytes": 2437
     },
     {
       "slug": "fb-sub",
@@ -1289,7 +1289,7 @@
       "section": "Function blocks",
       "order": 159,
       "file": "Function blocks/fb-sub.md",
-      "bytes": 1722
+      "bytes": 1718
     },
     {
       "slug": "fb-mul",
@@ -1297,7 +1297,7 @@
       "section": "Function blocks",
       "order": 160,
       "file": "Function blocks/fb-mul.md",
-      "bytes": 1730
+      "bytes": 1726
     },
     {
       "slug": "fb-div",
@@ -1305,7 +1305,7 @@
       "section": "Function blocks",
       "order": 161,
       "file": "Function blocks/fb-div.md",
-      "bytes": 2286
+      "bytes": 2282
     },
     {
       "slug": "fb-min",
@@ -1313,7 +1313,7 @@
       "section": "Function blocks",
       "order": 162,
       "file": "Function blocks/fb-min.md",
-      "bytes": 1687
+      "bytes": 1683
     },
     {
       "slug": "fb-max",
@@ -1321,7 +1321,7 @@
       "section": "Function blocks",
       "order": 163,
       "file": "Function blocks/fb-max.md",
-      "bytes": 1734
+      "bytes": 1730
     },
     {
       "slug": "fb-abs",
@@ -1329,7 +1329,7 @@
       "section": "Function blocks",
       "order": 164,
       "file": "Function blocks/fb-abs.md",
-      "bytes": 1317
+      "bytes": 1313
     },
     {
       "slug": "fb-move",
@@ -1337,7 +1337,7 @@
       "section": "Function blocks",
       "order": 165,
       "file": "Function blocks/fb-move.md",
-      "bytes": 1255
+      "bytes": 1251
     },
     {
       "slug": "fb-gt",
@@ -1345,7 +1345,7 @@
       "section": "Function blocks",
       "order": 166,
       "file": "Function blocks/fb-gt.md",
-      "bytes": 2176
+      "bytes": 2172
     },
     {
       "slug": "fb-ge",
@@ -1353,7 +1353,7 @@
       "section": "Function blocks",
       "order": 167,
       "file": "Function blocks/fb-ge.md",
-      "bytes": 1885
+      "bytes": 1881
     },
     {
       "slug": "fb-lt",
@@ -1361,7 +1361,7 @@
       "section": "Function blocks",
       "order": 168,
       "file": "Function blocks/fb-lt.md",
-      "bytes": 1893
+      "bytes": 1889
     },
     {
       "slug": "fb-le",
@@ -1369,7 +1369,7 @@
       "section": "Function blocks",
       "order": 169,
       "file": "Function blocks/fb-le.md",
-      "bytes": 1885
+      "bytes": 1881
     },
     {
       "slug": "fb-eq",
@@ -1377,7 +1377,7 @@
       "section": "Function blocks",
       "order": 170,
       "file": "Function blocks/fb-eq.md",
-      "bytes": 1751
+      "bytes": 1747
     },
     {
       "slug": "fb-sel",
@@ -1385,7 +1385,7 @@
       "section": "Function blocks",
       "order": 171,
       "file": "Function blocks/fb-sel.md",
-      "bytes": 1585
+      "bytes": 1581
     },
     {
       "slug": "fb-scale",
@@ -1393,7 +1393,7 @@
       "section": "Function blocks",
       "order": 172,
       "file": "Function blocks/fb-scale.md",
-      "bytes": 2541
+      "bytes": 2537
     },
     {
       "slug": "fb-limit",
@@ -1401,7 +1401,7 @@
       "section": "Function blocks",
       "order": 173,
       "file": "Function blocks/fb-limit.md",
-      "bytes": 1829
+      "bytes": 1825
     },
     {
       "slug": "fb-hyst",
@@ -1409,7 +1409,7 @@
       "section": "Function blocks",
       "order": 174,
       "file": "Function blocks/fb-hyst.md",
-      "bytes": 2257
+      "bytes": 2237
     },
     {
       "slug": "fb-ramp",
@@ -1417,7 +1417,7 @@
       "section": "Function blocks",
       "order": 175,
       "file": "Function blocks/fb-ramp.md",
-      "bytes": 1626
+      "bytes": 1606
     },
     {
       "slug": "fb-pt1",
@@ -1425,7 +1425,7 @@
       "section": "Function blocks",
       "order": 176,
       "file": "Function blocks/fb-pt1.md",
-      "bytes": 1932
+      "bytes": 1912
     },
     {
       "slug": "fb-motor",
@@ -1433,7 +1433,7 @@
       "section": "Function blocks",
       "order": 177,
       "file": "Function blocks/fb-motor.md",
-      "bytes": 2872
+      "bytes": 2848
     },
     {
       "slug": "fb-valve",
@@ -1441,7 +1441,7 @@
       "section": "Function blocks",
       "order": 178,
       "file": "Function blocks/fb-valve.md",
-      "bytes": 2504
+      "bytes": 2480
     },
     {
       "slug": "fb-pid",
@@ -1449,7 +1449,7 @@
       "section": "Function blocks",
       "order": 179,
       "file": "Function blocks/fb-pid.md",
-      "bytes": 3929
+      "bytes": 3905
     },
     {
       "slug": "fb-co_cia402",
@@ -1457,7 +1457,7 @@
       "section": "Function blocks",
       "order": 180,
       "file": "Function blocks/fb-co_cia402.md",
-      "bytes": 3055
+      "bytes": 3031
     },
     {
       "slug": "fb-co_sdowrite",
@@ -1481,7 +1481,7 @@
       "section": "Function blocks",
       "order": 183,
       "file": "Function blocks/fb-co_ramptime.md",
-      "bytes": 1684
+      "bytes": 1668
     },
     {
       "slug": "fb-ir_send",
@@ -1489,7 +1489,7 @@
       "section": "Function blocks",
       "order": 184,
       "file": "Function blocks/fb-ir_send.md",
-      "bytes": 2269
+      "bytes": 2245
     },
     {
       "slug": "fb-sms_send",
@@ -1497,7 +1497,7 @@
       "section": "Function blocks",
       "order": 185,
       "file": "Function blocks/fb-sms_send.md",
-      "bytes": 3002
+      "bytes": 2990
     },
     {
       "slug": "fb-gsm_info",
@@ -1505,7 +1505,7 @@
       "section": "Function blocks",
       "order": 186,
       "file": "Function blocks/fb-gsm_info.md",
-      "bytes": 2265
+      "bytes": 2241
     },
     {
       "slug": "fb-uds_dtc",
@@ -1553,7 +1553,7 @@
       "section": "Function blocks",
       "order": 192,
       "file": "Function blocks/home-pushbutton.md",
-      "bytes": 1874
+      "bytes": 1850
     },
     {
       "slug": "home-multiclick",
@@ -1561,7 +1561,7 @@
       "section": "Function blocks",
       "order": 193,
       "file": "Function blocks/home-multiclick.md",
-      "bytes": 1344
+      "bytes": 1320
     },
     {
       "slug": "home-toggle",
@@ -1569,7 +1569,7 @@
       "section": "Function blocks",
       "order": 194,
       "file": "Function blocks/home-toggle.md",
-      "bytes": 1180
+      "bytes": 1160
     },
     {
       "slug": "home-stairlight",
@@ -1577,7 +1577,7 @@
       "section": "Function blocks",
       "order": 195,
       "file": "Function blocks/home-stairlight.md",
-      "bytes": 1646
+      "bytes": 1622
     },
     {
       "slug": "home-dimmer",
@@ -1585,7 +1585,7 @@
       "section": "Function blocks",
       "order": 196,
       "file": "Function blocks/home-dimmer.md",
-      "bytes": 1952
+      "bytes": 1928
     },
     {
       "slug": "home-pwm",
@@ -1593,7 +1593,7 @@
       "section": "Function blocks",
       "order": 197,
       "file": "Function blocks/home-pwm.md",
-      "bytes": 1003
+      "bytes": 983
     },
     {
       "slug": "home-blinds",
@@ -1601,7 +1601,7 @@
       "section": "Function blocks",
       "order": 198,
       "file": "Function blocks/home-blinds.md",
-      "bytes": 2436
+      "bytes": 2412
     },
     {
       "slug": "home-travel",
@@ -1609,7 +1609,7 @@
       "section": "Function blocks",
       "order": 199,
       "file": "Function blocks/home-travel.md",
-      "bytes": 1387
+      "bytes": 1363
     },
     {
       "slug": "home-presence",
@@ -1617,7 +1617,7 @@
       "section": "Function blocks",
       "order": 200,
       "file": "Function blocks/home-presence.md",
-      "bytes": 1284
+      "bytes": 1264
     },
     {
       "slug": "home-twilight",
@@ -1625,7 +1625,7 @@
       "section": "Function blocks",
       "order": 201,
       "file": "Function blocks/home-twilight.md",
-      "bytes": 1557
+      "bytes": 1537
     },
     {
       "slug": "home-thermostat",
@@ -1633,7 +1633,7 @@
       "section": "Function blocks",
       "order": 202,
       "file": "Function blocks/home-thermostat.md",
-      "bytes": 2232
+      "bytes": 2208
     },
     {
       "slug": "home-daytime",
@@ -1641,7 +1641,7 @@
       "section": "Function blocks",
       "order": 203,
       "file": "Function blocks/home-daytime.md",
-      "bytes": 1889
+      "bytes": 1869
     },
     {
       "slug": "home-suntimes",
@@ -1649,7 +1649,7 @@
       "section": "Function blocks",
       "order": 204,
       "file": "Function blocks/home-suntimes.md",
-      "bytes": 1543
+      "bytes": 1519
     },
     {
       "slug": "home-astro",
@@ -1657,7 +1657,7 @@
       "section": "Function blocks",
       "order": 205,
       "file": "Function blocks/home-astro.md",
-      "bytes": 1754
+      "bytes": 1730
     },
     {
       "slug": "home-schedule",
@@ -1665,7 +1665,7 @@
       "section": "Function blocks",
       "order": 206,
       "file": "Function blocks/home-schedule.md",
-      "bytes": 2177
+      "bytes": 2153
     },
     {
       "slug": "home-scene",
@@ -1673,7 +1673,7 @@
       "section": "Function blocks",
       "order": 207,
       "file": "Function blocks/home-scene.md",
-      "bytes": 1859
+      "bytes": 1835
     },
     {
       "slug": "home-gate",
@@ -1681,7 +1681,7 @@
       "section": "Function blocks",
       "order": 208,
       "file": "Function blocks/home-gate.md",
-      "bytes": 1909
+      "bytes": 1885
     },
     {
       "slug": "home-vent",
@@ -1689,7 +1689,7 @@
       "section": "Function blocks",
       "order": 209,
       "file": "Function blocks/home-vent.md",
-      "bytes": 1691
+      "bytes": 1667
     },
     {
       "slug": "home-central",
@@ -1697,7 +1697,7 @@
       "section": "Function blocks",
       "order": 210,
       "file": "Function blocks/home-central.md",
-      "bytes": 1668
+      "bytes": 1644
     },
     {
       "slug": "home-energy",
@@ -1705,7 +1705,7 @@
       "section": "Function blocks",
       "order": 211,
       "file": "Function blocks/home-energy.md",
-      "bytes": 1354
+      "bytes": 1330
     },
     {
       "slug": "drv-drive",
@@ -1713,7 +1713,7 @@
       "section": "Function blocks",
       "order": 212,
       "file": "Function blocks/drv-drive.md",
-      "bytes": 5413
+      "bytes": 5369
     },
     {
       "slug": "vision",
@@ -2825,7 +2825,7 @@
       "section": "About",
       "order": 351,
       "file": "About/changelog.md",
-      "bytes": 139124
+      "bytes": 140839
     }
   ],
   "assets": [

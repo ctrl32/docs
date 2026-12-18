@@ -95,9 +95,18 @@ and the device does that by itself.
 ### Touch controllers
 
 The touch controller is named where the display is described: in the
-**Touch controller** field of a panel of your own, or as `touch: { type: }`
-in a board file. Every controller works on every ESP32 chip that carries
-a display.
+**Touch controller** row of the board page - under a display picked from
+the controller list and under a panel of your own alike - or as
+`touch: { type: }` in a board file. Every controller works on every ESP32
+chip that carries a display.
+
+A display picked from the list starts with the touch it is usually sold
+with. Pick another controller, or *no touch*, and the pin rows follow it.
+**Touch axes** says how the controller's axes lie on the glass (swap X and
+Y, mirror X, mirror Y). A resistive film (NS2009, TSC2007, XPT2046) also
+has **Touch range**: the raw values it reads at the glass's edges - min X,
+min Y, max X, max Y. An I2C touch chip is listed under **I2C** in the
+devices tree; a click on it opens the board page.
 
 | Controller | Name in a board file | Kind | Wired on |
 |:---|:---|:---|:---|

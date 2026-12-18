@@ -17,6 +17,37 @@ Versions are plain numbers in the form `generation.feature.build`:
 the last field counts builds, the middle one grows with new
 capabilities, the first one practically never moves.
 
+## 1.18.000
+
+A new line: the runtimes are built again, so update the runtime of each
+device (over the network or over USB, as always -
+[Download to the board](/docs/deployment/deploy/)).
+
+- **The touch controller of any display.** On a chip with a display
+  picked from the list, the board page now has the touch rows too: the
+  controller (or none), how its axes lie on the glass, and for a
+  resistive film the raw range at the glass's edges. The pins follow the
+  controller - the I2C pair, or the four lines of an XPT2046. The touch
+  chip is listed under I2C in the devices tree.
+- **A controller stands in the list once.** The size is the row under
+  it; a controller known at several sizes offers them in a list beside
+  the size, and a pick loads that display's own settings.
+- **The ST page in two close windows.** The declarations sit in one
+  frame, the program's field is as wide as they are with its line
+  numbers inside it, and the program opens on its first statement. Code
+  is shown smaller, so more of it fits.
+- **ST from the left edge.** The declarations and the statements of a
+  program start at the left edge; only the body of IF, CASE and the
+  loops is indented. Every example is laid out this way.
+- **The properties of a screen element are one table.** Property on the
+  left, value on the right, in categories that fold - Position, Content,
+  Graphics, Element, States and motion - all on one page.
+- **The Terminal's text can be copied.** Lines are selected with the
+  mouse and copied; a button copies everything.
+- **A turned project stays turned.** Picking a display controller on a
+  project rotated by 90 or 270 degrees keeps the screens' width and
+  height the right way round.
+
 ## 1.17.000
 
 A new line: every device takes a new runtime (over the network or over
