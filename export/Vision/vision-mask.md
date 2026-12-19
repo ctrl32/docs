@@ -2,8 +2,8 @@
 title: "Filters: Mask"
 slug: vision-mask
 section: "Vision"
-order: 249
-sidebar_position: 249
+order: 250
+sidebar_position: 250
 image: img/vbc-mask.webp
 image_alt: "The Mask block on the Vision canvas"
 generator: tools/docs_export.py

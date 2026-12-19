@@ -2,8 +2,8 @@
 title: "Geometry: Crop"
 slug: vision-crop
 section: "Vision"
-order: 218
-sidebar_position: 218
+order: 219
+sidebar_position: 219
 image: img/vbc-crop.webp
 image_alt: "The Crop block on the Vision canvas"
 generator: tools/docs_export.py

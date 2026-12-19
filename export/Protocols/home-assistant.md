@@ -2,8 +2,8 @@
 title: "Home Assistant"
 slug: home-assistant
 section: "Protocols"
-order: 313
-sidebar_position: 313
+order: 314
+sidebar_position: 314
 generator: tools/docs_export.py
 ---
 

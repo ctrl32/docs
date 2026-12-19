@@ -2,8 +2,8 @@
 title: "Filters: Blur"
 slug: vision-blur
 section: "Vision"
-order: 237
-sidebar_position: 237
+order: 238
+sidebar_position: 238
 image: img/vbc-blur.webp
 image_alt: "The Blur block on the Vision canvas"
 generator: tools/docs_export.py

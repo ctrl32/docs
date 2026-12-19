@@ -2,8 +2,8 @@
 title: "Home automation: MULTICLICK"
 slug: home-multiclick
 section: "Function blocks"
-order: 193
-sidebar_position: 193
+order: 194
+sidebar_position: 194
 generator: tools/docs_export.py
 ---
 

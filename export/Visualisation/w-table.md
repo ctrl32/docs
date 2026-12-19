@@ -2,8 +2,8 @@
 title: "Indicators: table"
 slug: w-table
 section: "Visualisation"
-order: 58
-sidebar_position: 58
+order: 59
+sidebar_position: 59
 image: img/wl-table.webp
 image_alt: "The table widget on a screen"
 generator: tools/docs_export.py

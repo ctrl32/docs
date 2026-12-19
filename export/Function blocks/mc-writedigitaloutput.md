@@ -2,8 +2,8 @@
 title: "Motion, probes and digital words: MC_WriteDigitalOutput"
 slug: mc-writedigitaloutput
 section: "Function blocks"
-order: 139
-sidebar_position: 139
+order: 140
+sidebar_position: 140
 image: img/blk-mcwdo-ld.webp
 image_alt: "MC_WriteDigitalOutput on a rung of a ladder program"
 generator: tools/docs_export.py

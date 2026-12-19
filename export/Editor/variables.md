@@ -225,6 +225,45 @@ choice beside the name, next to *input* and *output*. Type the name, pick
 *analog input*, and the variable exists with the pin already set; the
 same choice turns it back into a digital one.
 
+## Variables of a program and of a block
+
+Not every variable has to be global.
+
+**A ladder or FBD program has variables of its own.** They are declared
+in the table of the declaration window at the top of the program's page
+(*Add variable*: a name, a type, an initial value, an address if it
+sits on a pin). Inside its program such a variable is called by its
+plain name, `i`; everywhere else - another program, an ST text, a
+screen - by `<program>.<name>`, `P1.i`. Two programs may both have an
+`i`. The declaration window lists only what the program declares
+itself, never the project's VAR.
+
+![A ladder program with a variable of its own in the declaration table](img/decl-own.webp){: .sb-center}
+
+**A function block's own variables exist once per instance.** A block
+`LATCH` that declares `m`, used twice as `L1` and `L2`, has `L1.m` and
+`L2.m`, and any program reads them by those names - in ST, on a contact,
+on a block's pin. Blocks inside blocks chain: `Line.Pump.hours`.
+
+**A block written in ST** is read the same way: a variable of its `VAR`
+is `<instance>.<name>` for an instance placed on a diagram and
+`<program>.<instance>.<name>` for one an ST program declares.
+
+```iecst
+total := T1.n + FILL.t2.n;
+```
+
+!!! note "Read, do not write, from outside"
+    The value lives in the instance; what another program reads is a
+    copy the owner refreshes at the end of every cycle. A write from
+    outside is overwritten a cycle later - give the block an input for
+    what the outside has to set.
+
+Every input, output and marker also has an address (`%IX0.4`, `%MW6`) -
+see [Addresses](/docs/editor-overview/addresses/).
+
+---
+
 ## System variables
 
 Every project has a set of variables the device fills in by itself,

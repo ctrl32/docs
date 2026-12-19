@@ -2,8 +2,8 @@
 title: "Maths: ABS"
 slug: fb-abs
 section: "Function blocks"
-order: 164
-sidebar_position: 164
+order: 165
+sidebar_position: 165
 image: img/blk-abs-ld.webp
 image_alt: "ABS in the editor"
 generator: tools/docs_export.py

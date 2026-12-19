@@ -2,8 +2,8 @@
 title: "net32"
 slug: net32
 section: "Protocols"
-order: 319
-sidebar_position: 319
+order: 320
+sidebar_position: 320
 generator: tools/docs_export.py
 ---
 

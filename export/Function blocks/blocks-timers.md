@@ -2,8 +2,8 @@
 title: "Timers"
 slug: blocks-timers
 section: "Function blocks"
-order: 85
-sidebar_position: 85
+order: 86
+sidebar_position: 86
 generator: tools/docs_export.py
 ---
 

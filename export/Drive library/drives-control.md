@@ -2,8 +2,8 @@
 title: "Control from the device"
 slug: drives-control
 section: "Drive library"
-order: 324
-sidebar_position: 324
+order: 325
+sidebar_position: 325
 image: img/drv-block.webp
 image_alt: "The DRIVE block bound to a drive"
 generator: tools/docs_export.py

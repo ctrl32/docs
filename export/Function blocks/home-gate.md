@@ -2,8 +2,8 @@
 title: "Home automation: GATE"
 slug: home-gate
 section: "Function blocks"
-order: 208
-sidebar_position: 208
+order: 209
+sidebar_position: 209
 generator: tools/docs_export.py
 ---
 

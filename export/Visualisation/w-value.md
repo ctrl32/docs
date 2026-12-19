@@ -2,8 +2,8 @@
 title: "Text and values: value"
 slug: w-value
 section: "Visualisation"
-order: 36
-sidebar_position: 36
+order: 37
+sidebar_position: 37
 image: img/gallery-value.webp
 image_alt: "The value widget on a screen"
 generator: tools/docs_export.py

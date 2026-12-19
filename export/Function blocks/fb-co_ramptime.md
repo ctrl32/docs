@@ -2,8 +2,8 @@
 title: "CANopen: CO_RAMPTIME"
 slug: fb-co_ramptime
 section: "Function blocks"
-order: 183
-sidebar_position: 183
+order: 184
+sidebar_position: 184
 image: img/blk-coramp-web.webp
 image_alt: "CO_RAMPTIME in the editor"
 generator: tools/docs_export.py

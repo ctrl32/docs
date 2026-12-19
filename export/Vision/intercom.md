@@ -2,8 +2,8 @@
 title: "Intercom"
 slug: intercom
 section: "Vision"
-order: 215
-sidebar_position: 215
+order: 216
+sidebar_position: 216
 generator: tools/docs_export.py
 ---
 

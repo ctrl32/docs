@@ -2,8 +2,8 @@
 title: "Home automation"
 slug: blocks-home
 section: "Function blocks"
-order: 142
-sidebar_position: 142
+order: 143
+sidebar_position: 143
 generator: tools/docs_export.py
 ---
 

@@ -2,8 +2,8 @@
 title: "Containers: popup"
 slug: w-popup
 section: "Visualisation"
-order: 32
-sidebar_position: 32
+order: 33
+sidebar_position: 33
 generator: tools/docs_export.py
 ---
 

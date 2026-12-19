@@ -2,8 +2,8 @@
 title: "Timers: TON"
 slug: fb-ton
 section: "Function blocks"
-order: 144
-sidebar_position: 144
+order: 145
+sidebar_position: 145
 image: img/blk-ton-ld.webp
 image_alt: "TON in the editor"
 generator: tools/docs_export.py

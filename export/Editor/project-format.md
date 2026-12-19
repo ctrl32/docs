@@ -2,8 +2,8 @@
 title: "The project file"
 slug: project-format
 section: "Editor"
-order: 15
-sidebar_position: 15
+order: 16
+sidebar_position: 16
 generator: tools/docs_export.py
 ---
 

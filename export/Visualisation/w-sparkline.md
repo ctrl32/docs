@@ -2,8 +2,8 @@
 title: "Charts: sparkline"
 slug: w-sparkline
 section: "Visualisation"
-order: 76
-sidebar_position: 76
+order: 77
+sidebar_position: 77
 image: img/wl-sparkline.webp
 image_alt: "The sparkline widget on a screen"
 generator: tools/docs_export.py

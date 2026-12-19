@@ -2,8 +2,8 @@
 title: "Shapes: Open"
 slug: vision-open
 section: "Vision"
-order: 252
-sidebar_position: 252
+order: 253
+sidebar_position: 253
 image: img/vbc-open.webp
 image_alt: "The Open block on the Vision canvas"
 generator: tools/docs_export.py

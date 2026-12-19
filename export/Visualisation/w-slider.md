@@ -2,8 +2,8 @@
 title: "Controls: slider"
 slug: w-slider
 section: "Visualisation"
-order: 41
-sidebar_position: 41
+order: 42
+sidebar_position: 42
 image: img/gallery-controls.webp
 image_alt: "The slider widget on a screen"
 generator: tools/docs_export.py

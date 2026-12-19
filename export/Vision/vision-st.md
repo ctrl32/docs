@@ -2,8 +2,8 @@
 title: "Logic: ST code"
 slug: vision-st
 section: "Vision"
-order: 279
-sidebar_position: 279
+order: 280
+sidebar_position: 280
 image: img/vbc-st.webp
 image_alt: "The ST code block on the Vision canvas"
 generator: tools/docs_export.py

@@ -2,8 +2,8 @@
 title: "Signal handling"
 slug: blocks-signal
 section: "Function blocks"
-order: 90
-sidebar_position: 90
+order: 91
+sidebar_position: 91
 generator: tools/docs_export.py
 ---
 

@@ -2,8 +2,8 @@
 title: "Measurements: Line (fit)"
 slug: vision-line_fit
 section: "Vision"
-order: 294
-sidebar_position: 294
+order: 295
+sidebar_position: 295
 image: img/vbc-line_fit.webp
 image_alt: "The Line (fit) block on the Vision canvas"
 generator: tools/docs_export.py

@@ -2,8 +2,8 @@
 title: "Controls: checkbox"
 slug: w-checkbox
 section: "Visualisation"
-order: 45
-sidebar_position: 45
+order: 46
+sidebar_position: 46
 image: img/wl-checkbox.webp
 image_alt: "The checkbox widget on a screen"
 generator: tools/docs_export.py

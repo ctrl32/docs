@@ -2,8 +2,8 @@
 title: "Home automation: PWM"
 slug: home-pwm
 section: "Function blocks"
-order: 197
-sidebar_position: 197
+order: 198
+sidebar_position: 198
 generator: tools/docs_export.py
 ---
 

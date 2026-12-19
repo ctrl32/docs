@@ -2,8 +2,8 @@
 title: "Finding objects: Find circles"
 slug: vision-circles
 section: "Vision"
-order: 264
-sidebar_position: 264
+order: 265
+sidebar_position: 265
 image: img/vbc-circles.webp
 image_alt: "The Find circles block on the Vision canvas"
 generator: tools/docs_export.py

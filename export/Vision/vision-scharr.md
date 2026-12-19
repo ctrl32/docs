@@ -2,8 +2,8 @@
 title: "Edges: Gradient (fine)"
 slug: vision-scharr
 section: "Vision"
-order: 262
-sidebar_position: 262
+order: 263
+sidebar_position: 263
 image: img/vbc-scharr.webp
 image_alt: "The Gradient (fine) block on the Vision canvas"
 generator: tools/docs_export.py

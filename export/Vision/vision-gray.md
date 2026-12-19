@@ -2,8 +2,8 @@
 title: "Colour: Grayscale"
 slug: vision-gray
 section: "Vision"
-order: 229
-sidebar_position: 229
+order: 230
+sidebar_position: 230
 image: img/vbc-gray.webp
 image_alt: "The Grayscale block on the Vision canvas"
 generator: tools/docs_export.py

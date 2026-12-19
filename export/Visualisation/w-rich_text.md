@@ -2,8 +2,8 @@
 title: "Text and values: rich_text"
 slug: w-rich_text
 section: "Visualisation"
-order: 38
-sidebar_position: 38
+order: 39
+sidebar_position: 39
 image: img/wl-rich_text.webp
 image_alt: "The rich_text widget on a screen"
 generator: tools/docs_export.py

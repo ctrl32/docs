@@ -2,8 +2,8 @@
 title: "Charts"
 slug: widgets-charts
 section: "Visualisation"
-order: 27
-sidebar_position: 27
+order: 28
+sidebar_position: 28
 generator: tools/docs_export.py
 ---
 

@@ -2,8 +2,8 @@
 title: "Property reference"
 slug: widgets
 section: "Visualisation"
-order: 28
-sidebar_position: 28
+order: 29
+sidebar_position: 29
 generator: tools/docs_export.py
 ---
 

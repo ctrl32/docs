@@ -2,8 +2,8 @@
 title: "Containers: tabs"
 slug: w-tabs
 section: "Visualisation"
-order: 31
-sidebar_position: 31
+order: 32
+sidebar_position: 32
 generator: tools/docs_export.py
 ---
 

@@ -2,8 +2,8 @@
 title: "I/O expanders and drivers"
 slug: peripherals-io
 section: "Chips and services"
-order: 333
-sidebar_position: 333
+order: 334
+sidebar_position: 334
 generator: tools/docs_export.py
 ---
 

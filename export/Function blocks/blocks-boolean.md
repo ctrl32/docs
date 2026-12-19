@@ -2,8 +2,8 @@
 title: "Boolean"
 slug: blocks-boolean
 section: "Function blocks"
-order: 87
-sidebar_position: 87
+order: 88
+sidebar_position: 88
 generator: tools/docs_export.py
 ---
 

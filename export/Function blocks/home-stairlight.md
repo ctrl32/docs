@@ -2,8 +2,8 @@
 title: "Home automation: STAIRLIGHT"
 slug: home-stairlight
 section: "Function blocks"
-order: 195
-sidebar_position: 195
+order: 196
+sidebar_position: 196
 image: img/home-lights.webp
 image_alt: "STAIRLIGHT in the editor"
 generator: tools/docs_export.py

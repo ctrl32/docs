@@ -2,8 +2,8 @@
 title: "Filters: Smooth, keep edges"
 slug: vision-bilateral
 section: "Vision"
-order: 244
-sidebar_position: 244
+order: 245
+sidebar_position: 245
 image: img/vbc-bilateral.webp
 image_alt: "The Smooth, keep edges block on the Vision canvas"
 generator: tools/docs_export.py

@@ -2,8 +2,8 @@
 title: "Controls: spinbox"
 slug: w-spinbox
 section: "Visualisation"
-order: 48
-sidebar_position: 48
+order: 49
+sidebar_position: 49
 image: img/wl-spinbox.webp
 image_alt: "The spinbox widget on a screen"
 generator: tools/docs_export.py

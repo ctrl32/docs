@@ -2,8 +2,8 @@
 title: "Finding your boards"
 slug: find-devices
 section: "Deployment"
-order: 337
-sidebar_position: 337
+order: 338
+sidebar_position: 338
 generator: tools/docs_export.py
 ---
 

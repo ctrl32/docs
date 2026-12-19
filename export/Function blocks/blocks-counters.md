@@ -2,8 +2,8 @@
 title: "Counters"
 slug: blocks-counters
 section: "Function blocks"
-order: 86
-sidebar_position: 86
+order: 87
+sidebar_position: 87
 generator: tools/docs_export.py
 ---
 

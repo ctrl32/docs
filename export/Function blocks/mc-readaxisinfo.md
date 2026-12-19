@@ -2,8 +2,8 @@
 title: "Motion, reading the axis: MC_ReadAxisInfo"
 slug: mc-readaxisinfo
 section: "Function blocks"
-order: 110
-sidebar_position: 110
+order: 111
+sidebar_position: 111
 image: img/blk-mcrai-ld.webp
 image_alt: "MC_ReadAxisInfo on a rung of a ladder program"
 generator: tools/docs_export.py

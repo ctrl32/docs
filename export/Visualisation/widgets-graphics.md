@@ -2,8 +2,8 @@
 title: "Images and icons"
 slug: widgets-graphics
 section: "Visualisation"
-order: 25
-sidebar_position: 25
+order: 26
+sidebar_position: 26
 generator: tools/docs_export.py
 ---
 

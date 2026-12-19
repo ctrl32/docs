@@ -2,8 +2,8 @@
 title: "Controls: button"
 slug: w-button
 section: "Visualisation"
-order: 39
-sidebar_position: 39
+order: 40
+sidebar_position: 40
 image: img/gallery-controls.webp
 image_alt: "The button widget on a screen"
 generator: tools/docs_export.py

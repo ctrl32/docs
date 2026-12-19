@@ -2,8 +2,8 @@
 title: "Finding objects: Find lines"
 slug: vision-lines
 section: "Vision"
-order: 266
-sidebar_position: 266
+order: 267
+sidebar_position: 267
 image: img/vbc-lines.webp
 image_alt: "The Find lines block on the Vision canvas"
 generator: tools/docs_export.py

@@ -2,8 +2,8 @@
 title: "Equipment: MOTOR"
 slug: fb-motor
 section: "Function blocks"
-order: 177
-sidebar_position: 177
+order: 178
+sidebar_position: 178
 image: img/blk-motor-ld.webp
 image_alt: "MOTOR in the editor"
 generator: tools/docs_export.py

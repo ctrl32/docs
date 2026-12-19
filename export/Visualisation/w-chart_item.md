@@ -2,8 +2,8 @@
 title: "Charts: chart_item"
 slug: w-chart_item
 section: "Visualisation"
-order: 77
-sidebar_position: 77
+order: 78
+sidebar_position: 78
 generator: tools/docs_export.py
 ---
 

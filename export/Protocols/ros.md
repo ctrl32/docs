@@ -2,8 +2,8 @@
 title: "ROS 2"
 slug: ros
 section: "Protocols"
-order: 312
-sidebar_position: 312
+order: 313
+sidebar_position: 313
 image: img/ros-page.webp
 image_alt: "The ROS 2 page of a Linux device in the editor"
 generator: tools/docs_export.py

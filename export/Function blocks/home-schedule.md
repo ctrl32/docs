@@ -2,8 +2,8 @@
 title: "Home automation: SCHEDULE"
 slug: home-schedule
 section: "Function blocks"
-order: 206
-sidebar_position: 206
+order: 207
+sidebar_position: 207
 generator: tools/docs_export.py
 ---
 

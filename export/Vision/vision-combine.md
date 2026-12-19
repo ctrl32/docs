@@ -2,8 +2,8 @@
 title: "Filters: Combine pictures"
 slug: vision-combine
 section: "Vision"
-order: 248
-sidebar_position: 248
+order: 249
+sidebar_position: 249
 image: img/vbc-combine.webp
 image_alt: "The Combine pictures block on the Vision canvas"
 generator: tools/docs_export.py

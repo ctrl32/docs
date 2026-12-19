@@ -2,8 +2,8 @@
 title: "Shapes: Close"
 slug: vision-close
 section: "Vision"
-order: 253
-sidebar_position: 253
+order: 254
+sidebar_position: 254
 image: img/vbc-close.webp
 image_alt: "The Close block on the Vision canvas"
 generator: tools/docs_export.py

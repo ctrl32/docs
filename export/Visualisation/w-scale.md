@@ -2,8 +2,8 @@
 title: "Indicators: scale"
 slug: w-scale
 section: "Visualisation"
-order: 59
-sidebar_position: 59
+order: 60
+sidebar_position: 60
 image: img/wl-scale.webp
 image_alt: "The scale widget on a screen"
 generator: tools/docs_export.py

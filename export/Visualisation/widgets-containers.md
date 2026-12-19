@@ -2,8 +2,8 @@
 title: "Containers"
 slug: widgets-containers
 section: "Visualisation"
-order: 21
-sidebar_position: 21
+order: 22
+sidebar_position: 22
 generator: tools/docs_export.py
 ---
 

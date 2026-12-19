@@ -2,8 +2,8 @@
 title: "Setup screens and Quick setup"
 slug: drives-setup
 section: "Drive library"
-order: 323
-sidebar_position: 323
+order: 324
+sidebar_position: 324
 image: img/drv-motor.webp
 image_alt: "The Motor setup screen of a drive"
 generator: tools/docs_export.py

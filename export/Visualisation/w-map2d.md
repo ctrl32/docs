@@ -2,8 +2,8 @@
 title: "Images and icons: map2d"
 slug: w-map2d
 section: "Visualisation"
-order: 69
-sidebar_position: 69
+order: 70
+sidebar_position: 70
 image: img/wl-map2d.webp
 image_alt: "The map2d widget on a screen"
 generator: tools/docs_export.py

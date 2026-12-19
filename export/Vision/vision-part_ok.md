@@ -2,8 +2,8 @@
 title: "Measurements: Part in place"
 slug: vision-part_ok
 section: "Vision"
-order: 297
-sidebar_position: 297
+order: 298
+sidebar_position: 298
 image: img/vbc-part_ok.webp
 image_alt: "The Part in place block on the Vision canvas"
 generator: tools/docs_export.py

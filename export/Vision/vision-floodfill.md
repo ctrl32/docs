@@ -2,8 +2,8 @@
 title: "Finding objects: Fill from point"
 slug: vision-floodfill
 section: "Vision"
-order: 274
-sidebar_position: 274
+order: 275
+sidebar_position: 275
 image: img/vbc-floodfill.webp
 image_alt: "The Fill from point block on the Vision canvas"
 generator: tools/docs_export.py

@@ -2,8 +2,8 @@
 title: "Geometry: Fixture"
 slug: vision-fixture
 section: "Vision"
-order: 227
-sidebar_position: 227
+order: 228
+sidebar_position: 228
 image: img/vbc-fixture.webp
 image_alt: "The Fixture block on the Vision canvas"
 generator: tools/docs_export.py

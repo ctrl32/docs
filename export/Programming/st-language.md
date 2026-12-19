@@ -2,8 +2,8 @@
 title: "Structured Text (ST)"
 slug: st-language
 section: "Programming"
-order: 83
-sidebar_position: 83
+order: 84
+sidebar_position: 84
 generator: tools/docs_export.py
 ---
 

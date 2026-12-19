@@ -2,8 +2,8 @@
 title: "Shapes: Top-hat"
 slug: vision-tophat
 section: "Vision"
-order: 254
-sidebar_position: 254
+order: 255
+sidebar_position: 255
 image: img/vbc-tophat.webp
 image_alt: "The Top-hat block on the Vision canvas"
 generator: tools/docs_export.py

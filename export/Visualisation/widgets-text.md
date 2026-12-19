@@ -2,8 +2,8 @@
 title: "Text and values"
 slug: widgets-text
 section: "Visualisation"
-order: 22
-sidebar_position: 22
+order: 23
+sidebar_position: 23
 generator: tools/docs_export.py
 ---
 

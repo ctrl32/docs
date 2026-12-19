@@ -2,8 +2,8 @@
 title: "Vehicle diagnostics: UDS_CLEAR"
 slug: fb-uds_clear
 section: "Function blocks"
-order: 188
-sidebar_position: 188
+order: 189
+sidebar_position: 189
 generator: tools/docs_export.py
 ---
 

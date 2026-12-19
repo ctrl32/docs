@@ -2,8 +2,8 @@
 title: "Colour: White balance"
 slug: vision-balance
 section: "Vision"
-order: 236
-sidebar_position: 236
+order: 237
+sidebar_position: 237
 image: img/vbc-balance.webp
 image_alt: "The White balance block on the Vision canvas"
 generator: tools/docs_export.py

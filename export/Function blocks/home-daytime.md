@@ -2,8 +2,8 @@
 title: "Home automation: DAYTIME"
 slug: home-daytime
 section: "Function blocks"
-order: 203
-sidebar_position: 203
+order: 204
+sidebar_position: 204
 image: img/home-room.webp
 image_alt: "DAYTIME in the editor"
 generator: tools/docs_export.py

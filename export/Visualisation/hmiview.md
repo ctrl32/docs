@@ -2,8 +2,8 @@
 title: "HMIview — the panel screen"
 slug: hmiview
 section: "Visualisation"
-order: 18
-sidebar_position: 18
+order: 19
+sidebar_position: 19
 generator: tools/docs_export.py
 ---
 

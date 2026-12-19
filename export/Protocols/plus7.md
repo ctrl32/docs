@@ -2,8 +2,8 @@
 title: "+7 (S7 PLC)"
 slug: plus7
 section: "Protocols"
-order: 318
-sidebar_position: 318
+order: 319
+sidebar_position: 319
 generator: tools/docs_export.py
 ---
 

@@ -2,8 +2,8 @@
 title: "Measurements: Histogram"
 slug: vision-histogram
 section: "Vision"
-order: 289
-sidebar_position: 289
+order: 290
+sidebar_position: 290
 image: img/vbc-histogram.webp
 image_alt: "The Histogram block on the Vision canvas"
 generator: tools/docs_export.py

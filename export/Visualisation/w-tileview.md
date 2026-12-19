@@ -2,8 +2,8 @@
 title: "Containers: tileview"
 slug: w-tileview
 section: "Visualisation"
-order: 33
-sidebar_position: 33
+order: 34
+sidebar_position: 34
 image: img/wl-tileview.webp
 image_alt: "The tileview widget on a screen"
 generator: tools/docs_export.py

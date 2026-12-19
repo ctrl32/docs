@@ -2,8 +2,8 @@
 title: "Comparison: LT"
 slug: fb-lt
 section: "Function blocks"
-order: 168
-sidebar_position: 168
+order: 169
+sidebar_position: 169
 image: img/blk-lt-ld.webp
 image_alt: "LT in the editor"
 generator: tools/docs_export.py

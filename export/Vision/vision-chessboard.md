@@ -2,8 +2,8 @@
 title: "Finding objects: Find chessboard"
 slug: vision-chessboard
 section: "Vision"
-order: 277
-sidebar_position: 277
+order: 278
+sidebar_position: 278
 image: img/vbc-chessboard.webp
 image_alt: "The Find chessboard block on the Vision canvas"
 generator: tools/docs_export.py

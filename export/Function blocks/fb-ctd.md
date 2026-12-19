@@ -2,8 +2,8 @@
 title: "Counters: CTD"
 slug: fb-ctd
 section: "Function blocks"
-order: 149
-sidebar_position: 149
+order: 150
+sidebar_position: 150
 image: img/blk-ctd-ld.webp
 image_alt: "CTD in the editor"
 generator: tools/docs_export.py

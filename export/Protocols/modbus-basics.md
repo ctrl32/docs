@@ -2,8 +2,8 @@
 title: "What Modbus is"
 slug: modbus-basics
 section: "Protocols"
-order: 307
-sidebar_position: 307
+order: 308
+sidebar_position: 308
 generator: tools/docs_export.py
 ---
 

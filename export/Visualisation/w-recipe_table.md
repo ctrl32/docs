@@ -2,8 +2,8 @@
 title: "Controls: recipe_table"
 slug: w-recipe_table
 section: "Visualisation"
-order: 44
-sidebar_position: 44
+order: 45
+sidebar_position: 45
 generator: tools/docs_export.py
 ---
 

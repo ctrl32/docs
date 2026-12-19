@@ -2,8 +2,8 @@
 title: "Equipment blocks"
 slug: blocks-equipment
 section: "Function blocks"
-order: 91
-sidebar_position: 91
+order: 92
+sidebar_position: 92
 generator: tools/docs_export.py
 ---
 

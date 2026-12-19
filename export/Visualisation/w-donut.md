@@ -2,8 +2,8 @@
 title: "Charts: donut"
 slug: w-donut
 section: "Visualisation"
-order: 75
-sidebar_position: 75
+order: 76
+sidebar_position: 76
 image: img/wl-donut.webp
 image_alt: "The donut widget on a screen"
 generator: tools/docs_export.py

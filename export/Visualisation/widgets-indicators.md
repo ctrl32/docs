@@ -2,8 +2,8 @@
 title: "Indicators"
 slug: widgets-indicators
 section: "Visualisation"
-order: 24
-sidebar_position: 24
+order: 25
+sidebar_position: 25
 generator: tools/docs_export.py
 ---
 

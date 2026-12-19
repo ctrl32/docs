@@ -2,8 +2,8 @@
 title: "Controls: wheel"
 slug: w-wheel
 section: "Visualisation"
-order: 53
-sidebar_position: 53
+order: 54
+sidebar_position: 54
 image: img/wl-wheel.webp
 image_alt: "The wheel widget on a screen"
 generator: tools/docs_export.py

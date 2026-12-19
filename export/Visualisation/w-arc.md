@@ -2,8 +2,8 @@
 title: "Controls: arc"
 slug: w-arc
 section: "Visualisation"
-order: 50
-sidebar_position: 50
+order: 51
+sidebar_position: 51
 image: img/wl-arc.webp
 image_alt: "The arc widget on a screen"
 generator: tools/docs_export.py

@@ -2,8 +2,8 @@
 title: "Motion, making it move: MC_SetOverride"
 slug: mc-setoverride
 section: "Function blocks"
-order: 105
-sidebar_position: 105
+order: 106
+sidebar_position: 106
 image: img/blk-mcovr-ld.webp
 image_alt: "MC_SetOverride on a rung of a ladder program"
 generator: tools/docs_export.py

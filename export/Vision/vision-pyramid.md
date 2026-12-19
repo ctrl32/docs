@@ -2,8 +2,8 @@
 title: "Geometry: Halve"
 slug: vision-pyramid
 section: "Vision"
-order: 225
-sidebar_position: 225
+order: 226
+sidebar_position: 226
 image: img/vbc-pyramid.webp
 image_alt: "The Halve block on the Vision canvas"
 generator: tools/docs_export.py

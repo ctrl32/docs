@@ -2,8 +2,8 @@
 title: "Indicators: qrcode"
 slug: w-qrcode
 section: "Visualisation"
-order: 61
-sidebar_position: 61
+order: 62
+sidebar_position: 62
 image: img/wl-qrcode.webp
 image_alt: "The qrcode widget on a screen"
 generator: tools/docs_export.py

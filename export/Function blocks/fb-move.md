@@ -2,8 +2,8 @@
 title: "Maths: MOVE"
 slug: fb-move
 section: "Function blocks"
-order: 165
-sidebar_position: 165
+order: 166
+sidebar_position: 166
 image: img/blk-move-ld.webp
 image_alt: "MOVE in the editor"
 generator: tools/docs_export.py

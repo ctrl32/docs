@@ -2,8 +2,8 @@
 title: "Shapes: Fill holes"
 slug: vision-fill_holes
 section: "Vision"
-order: 257
-sidebar_position: 257
+order: 258
+sidebar_position: 258
 image: img/vbc-fill_holes.webp
 image_alt: "The Fill holes block on the Vision canvas"
 generator: tools/docs_export.py

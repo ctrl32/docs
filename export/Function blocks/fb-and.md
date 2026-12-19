@@ -2,8 +2,8 @@
 title: "Boolean: AND"
 slug: fb-and
 section: "Function blocks"
-order: 154
-sidebar_position: 154
+order: 155
+sidebar_position: 155
 image: img/blk-and-ld.webp
 image_alt: "AND in the editor"
 generator: tools/docs_export.py

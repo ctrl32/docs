@@ -2,8 +2,8 @@
 title: "Motion, reading the axis: MC_WriteBoolParameter"
 slug: mc-writeboolparameter
 section: "Function blocks"
-order: 114
-sidebar_position: 114
+order: 115
+sidebar_position: 115
 image: img/blk-mcwbpar-ld.webp
 image_alt: "MC_WriteBoolParameter on a rung of a ladder program"
 generator: tools/docs_export.py

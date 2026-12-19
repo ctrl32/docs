@@ -2,8 +2,8 @@
 title: "Home automation: DIMMER"
 slug: home-dimmer
 section: "Function blocks"
-order: 196
-sidebar_position: 196
+order: 197
+sidebar_position: 197
 generator: tools/docs_export.py
 ---
 

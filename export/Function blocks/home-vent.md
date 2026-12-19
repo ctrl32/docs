@@ -2,8 +2,8 @@
 title: "Home automation: VENT"
 slug: home-vent
 section: "Function blocks"
-order: 209
-sidebar_position: 209
+order: 210
+sidebar_position: 210
 generator: tools/docs_export.py
 ---
 

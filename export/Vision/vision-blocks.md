@@ -2,8 +2,8 @@
 title: "Vision blocks"
 slug: vision-blocks
 section: "Vision"
-order: 216
-sidebar_position: 216
+order: 217
+sidebar_position: 217
 generator: tools/docs_export.py
 ---
 

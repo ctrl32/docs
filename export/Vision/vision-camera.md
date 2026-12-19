@@ -2,8 +2,8 @@
 title: "Source: Camera"
 slug: vision-camera
 section: "Vision"
-order: 217
-sidebar_position: 217
+order: 218
+sidebar_position: 218
 image: img/vbc-camera.webp
 image_alt: "The Camera block on the Vision canvas"
 generator: tools/docs_export.py

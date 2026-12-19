@@ -2,8 +2,8 @@
 title: "Vehicle diagnostics: UDS_DTC"
 slug: fb-uds_dtc
 section: "Function blocks"
-order: 187
-sidebar_position: 187
+order: 188
+sidebar_position: 188
 generator: tools/docs_export.py
 ---
 

@@ -2,8 +2,8 @@
 title: "CANopen"
 slug: canopen
 section: "Protocols"
-order: 314
-sidebar_position: 314
+order: 315
+sidebar_position: 315
 generator: tools/docs_export.py
 ---
 

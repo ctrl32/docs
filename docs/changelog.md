@@ -8,6 +8,28 @@ Versions are plain numbers in the form `generation.feature.build`:
 the last field counts builds, the middle one grows with new
 capabilities, the first one practically never moves.
 
+## 1.18.001
+
+An editor release inside the line: the runtimes stay as they are.
+
+- **Addresses.** Every input, output and marker has an address in the
+  IEC notation - `%IX0.4`, `%QW12`, `%MD3`, `%MW6`, `%MB13`. An address
+  goes into a declaration (`start AT %IX0.4 : BOOL;`) or straight into a
+  program, a ladder or a diagram with no declaration at all. The board
+  page, a chip's page and the VAR table have an Address column; typing
+  another byte there moves the whole device. Markers overlap: `%MW6` is
+  a half of `%MD3`. See [Addresses](addresses.md).
+- **A program's own variables.** A ladder or FBD program declares
+  variables of its own in its declaration window; inside the program
+  they go by their plain name, elsewhere by `P1.i`. The window lists
+  only what the program declares itself.
+- **A block's own variables, per instance.** `L1.m` and `L2.m` are two
+  values, read from any program; blocks in blocks chain. The variables
+  an ST block keeps in its `VAR` are read from outside the same way.
+  See [Variables](variables.md#variables-of-a-program-and-of-a-block).
+- **A program read back from a device** keeps a program's own variables
+  with their program.
+
 ## 1.18.000
 
 A new line: the runtimes are built again, so update the runtime of each

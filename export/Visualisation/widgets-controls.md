@@ -2,8 +2,8 @@
 title: "Controls"
 slug: widgets-controls
 section: "Visualisation"
-order: 23
-sidebar_position: 23
+order: 24
+sidebar_position: 24
 generator: tools/docs_export.py
 ---
 

@@ -2,8 +2,8 @@
 title: "Motion, making it move: MC_MoveVelocity"
 slug: mc-movevelocity
 section: "Function blocks"
-order: 97
-sidebar_position: 97
+order: 98
+sidebar_position: 98
 image: img/blk-mcvel-ld.webp
 image_alt: "MC_MoveVelocity on a rung of a ladder program"
 generator: tools/docs_export.py

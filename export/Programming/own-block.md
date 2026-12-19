@@ -2,8 +2,8 @@
 title: "Your own function block"
 slug: own-block
 section: "Programming"
-order: 82
-sidebar_position: 82
+order: 83
+sidebar_position: 83
 generator: tools/docs_export.py
 ---
 

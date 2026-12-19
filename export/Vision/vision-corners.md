@@ -2,8 +2,8 @@
 title: "Finding objects: Find corners"
 slug: vision-corners
 section: "Vision"
-order: 273
-sidebar_position: 273
+order: 274
+sidebar_position: 274
 image: img/vbc-corners.webp
 image_alt: "The Find corners block on the Vision canvas"
 generator: tools/docs_export.py

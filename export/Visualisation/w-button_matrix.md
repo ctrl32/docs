@@ -2,8 +2,8 @@
 title: "Controls: button_matrix"
 slug: w-button_matrix
 section: "Visualisation"
-order: 49
-sidebar_position: 49
+order: 50
+sidebar_position: 50
 image: img/wl-button_matrix.webp
 image_alt: "The button_matrix widget on a screen"
 generator: tools/docs_export.py

@@ -2,8 +2,8 @@
 title: "Home automation: ENERGY"
 slug: home-energy
 section: "Function blocks"
-order: 211
-sidebar_position: 211
+order: 212
+sidebar_position: 212
 generator: tools/docs_export.py
 ---
 

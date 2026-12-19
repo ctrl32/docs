@@ -2,8 +2,8 @@
 title: "Shapes: Dilate"
 slug: vision-dilate
 section: "Vision"
-order: 251
-sidebar_position: 251
+order: 252
+sidebar_position: 252
 image: img/vbc-dilate.webp
 image_alt: "The Dilate block on the Vision canvas"
 generator: tools/docs_export.py

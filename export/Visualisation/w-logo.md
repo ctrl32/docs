@@ -2,8 +2,8 @@
 title: "Images and icons: logo"
 slug: w-logo
 section: "Visualisation"
-order: 64
-sidebar_position: 64
+order: 65
+sidebar_position: 65
 generator: tools/docs_export.py
 ---
 

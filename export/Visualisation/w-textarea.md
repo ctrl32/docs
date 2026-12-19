@@ -2,8 +2,8 @@
 title: "Text and values: textarea"
 slug: w-textarea
 section: "Visualisation"
-order: 37
-sidebar_position: 37
+order: 38
+sidebar_position: 38
 image: img/wl-textarea.webp
 image_alt: "The textarea widget on a screen"
 generator: tools/docs_export.py

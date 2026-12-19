@@ -2,8 +2,8 @@
 title: "Text and values: label"
 slug: w-label
 section: "Visualisation"
-order: 35
-sidebar_position: 35
+order: 36
+sidebar_position: 36
 image: img/gallery-value.webp
 image_alt: "The label widget on a screen"
 generator: tools/docs_export.py

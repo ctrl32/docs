@@ -2,8 +2,8 @@
 title: "Motion, reading the axis: MC_ReadBoolParameter"
 slug: mc-readboolparameter
 section: "Function blocks"
-order: 112
-sidebar_position: 112
+order: 113
+sidebar_position: 113
 image: img/blk-mcrbpar-ld.webp
 image_alt: "MC_ReadBoolParameter on a rung of a ladder program"
 generator: tools/docs_export.py

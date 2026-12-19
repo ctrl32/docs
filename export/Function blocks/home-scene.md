@@ -2,8 +2,8 @@
 title: "Home automation: SCENE"
 slug: home-scene
 section: "Function blocks"
-order: 207
-sidebar_position: 207
+order: 208
+sidebar_position: 208
 generator: tools/docs_export.py
 ---
 

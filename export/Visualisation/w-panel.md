@@ -2,8 +2,8 @@
 title: "Containers: panel"
 slug: w-panel
 section: "Visualisation"
-order: 29
-sidebar_position: 29
+order: 30
+sidebar_position: 30
 image: img/gallery-cards.webp
 image_alt: "The panel widget on a screen"
 generator: tools/docs_export.py

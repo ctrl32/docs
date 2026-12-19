@@ -2,8 +2,8 @@
 title: "Maths"
 slug: blocks-math
 section: "Function blocks"
-order: 88
-sidebar_position: 88
+order: 89
+sidebar_position: 89
 generator: tools/docs_export.py
 ---
 

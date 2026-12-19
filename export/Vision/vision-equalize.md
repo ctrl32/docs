@@ -2,8 +2,8 @@
 title: "Filters: Equalize light"
 slug: vision-equalize
 section: "Vision"
-order: 240
-sidebar_position: 240
+order: 241
+sidebar_position: 241
 image: img/vbc-equalize.webp
 image_alt: "The Equalize light block on the Vision canvas"
 generator: tools/docs_export.py

@@ -2,8 +2,8 @@
 title: "Controls: menu"
 slug: w-menu
 section: "Visualisation"
-order: 51
-sidebar_position: 51
+order: 52
+sidebar_position: 52
 image: img/wl-menu.webp
 image_alt: "The menu widget on a screen"
 generator: tools/docs_export.py

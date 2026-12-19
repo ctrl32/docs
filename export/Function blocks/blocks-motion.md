@@ -2,8 +2,8 @@
 title: "Motion"
 slug: blocks-motion
 section: "Function blocks"
-order: 92
-sidebar_position: 92
+order: 93
+sidebar_position: 93
 generator: tools/docs_export.py
 ---
 

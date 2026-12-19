@@ -2,8 +2,8 @@
 title: "Maths: ADD"
 slug: fb-add
 section: "Function blocks"
-order: 158
-sidebar_position: 158
+order: 159
+sidebar_position: 159
 image: img/blk-add-ld.webp
 image_alt: "ADD in the editor"
 generator: tools/docs_export.py

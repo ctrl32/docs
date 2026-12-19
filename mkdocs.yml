@@ -74,6 +74,7 @@ nav:
       - Layout and how to work in it: editor.md
       - Controls and shortcuts: editor-controls.md
       - Variables: variables.md
+      - "Addresses (%I, %Q, %M)": addresses.md
       - The project file: project-format.md
       - The AI assistant (MCP): mcp.md
   - Visualisation:

@@ -2,8 +2,8 @@
 title: "Maths: MIN"
 slug: fb-min
 section: "Function blocks"
-order: 162
-sidebar_position: 162
+order: 163
+sidebar_position: 163
 image: img/blk-min-ld.webp
 image_alt: "MIN in the editor"
 generator: tools/docs_export.py

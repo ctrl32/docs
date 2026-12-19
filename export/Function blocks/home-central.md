@@ -2,8 +2,8 @@
 title: "Home automation: CENTRAL"
 slug: home-central
 section: "Function blocks"
-order: 210
-sidebar_position: 210
+order: 211
+sidebar_position: 211
 generator: tools/docs_export.py
 ---
 

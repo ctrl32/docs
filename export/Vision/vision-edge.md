@@ -2,8 +2,8 @@
 title: "Ready tools: Edge position"
 slug: vision-edge
 section: "Vision"
-order: 301
-sidebar_position: 301
+order: 302
+sidebar_position: 302
 image: img/vbc-edge.webp
 image_alt: "The Edge position block on the Vision canvas"
 generator: tools/docs_export.py

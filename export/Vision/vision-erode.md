@@ -2,8 +2,8 @@
 title: "Shapes: Erode"
 slug: vision-erode
 section: "Vision"
-order: 250
-sidebar_position: 250
+order: 251
+sidebar_position: 251
 image: img/vbc-erode.webp
 image_alt: "The Erode block on the Vision canvas"
 generator: tools/docs_export.py

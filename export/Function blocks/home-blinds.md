@@ -2,8 +2,8 @@
 title: "Home automation: BLINDS"
 slug: home-blinds
 section: "Function blocks"
-order: 198
-sidebar_position: 198
+order: 199
+sidebar_position: 199
 image: img/home-blinds.webp
 image_alt: "BLINDS in the editor"
 generator: tools/docs_export.py

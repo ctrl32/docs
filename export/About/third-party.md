@@ -2,8 +2,8 @@
 title: "Third-party licences"
 slug: third-party
 section: "About"
-order: 350
-sidebar_position: 350
+order: 351
+sidebar_position: 351
 generator: tools/docs_export.py
 ---
 

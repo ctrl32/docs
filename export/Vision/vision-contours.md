@@ -2,8 +2,8 @@
 title: "Finding objects: Find objects"
 slug: vision-contours
 section: "Vision"
-order: 263
-sidebar_position: 263
+order: 264
+sidebar_position: 264
 image: img/vbc-contours.webp
 image_alt: "The Find objects block on the Vision canvas"
 generator: tools/docs_export.py

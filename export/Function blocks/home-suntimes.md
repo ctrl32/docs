@@ -2,8 +2,8 @@
 title: "Home automation: SUNTIMES"
 slug: home-suntimes
 section: "Function blocks"
-order: 204
-sidebar_position: 204
+order: 205
+sidebar_position: 205
 generator: tools/docs_export.py
 ---
 

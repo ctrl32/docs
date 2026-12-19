@@ -2,8 +2,8 @@
 title: "Controls: nav"
 slug: w-nav
 section: "Visualisation"
-order: 42
-sidebar_position: 42
+order: 43
+sidebar_position: 43
 generator: tools/docs_export.py
 ---
 

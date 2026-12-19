@@ -2,8 +2,8 @@
 title: "Home automation: PUSHBUTTON"
 slug: home-pushbutton
 section: "Function blocks"
-order: 192
-sidebar_position: 192
+order: 193
+sidebar_position: 193
 image: img/home-lights.webp
 image_alt: "PUSHBUTTON in the editor"
 generator: tools/docs_export.py

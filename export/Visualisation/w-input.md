@@ -2,8 +2,8 @@
 title: "Controls: input"
 slug: w-input
 section: "Visualisation"
-order: 43
-sidebar_position: 43
+order: 44
+sidebar_position: 44
 image: img/gallery-controls.webp
 image_alt: "The input widget on a screen"
 generator: tools/docs_export.py

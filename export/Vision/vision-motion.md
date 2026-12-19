@@ -2,8 +2,8 @@
 title: "Filters: Motion"
 slug: vision-motion
 section: "Vision"
-order: 243
-sidebar_position: 243
+order: 244
+sidebar_position: 244
 image: img/vbc-motion.webp
 image_alt: "The Motion block on the Vision canvas"
 generator: tools/docs_export.py

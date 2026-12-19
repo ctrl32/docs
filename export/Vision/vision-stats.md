@@ -2,8 +2,8 @@
 title: "Measurements: Brightness statistics"
 slug: vision-stats
 section: "Vision"
-order: 287
-sidebar_position: 287
+order: 288
+sidebar_position: 288
 image: img/vbc-stats.webp
 image_alt: "The Brightness statistics block on the Vision canvas"
 generator: tools/docs_export.py

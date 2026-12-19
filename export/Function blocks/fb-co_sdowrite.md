@@ -2,8 +2,8 @@
 title: "CANopen: CO_SDOWRITE"
 slug: fb-co_sdowrite
 section: "Function blocks"
-order: 181
-sidebar_position: 181
+order: 182
+sidebar_position: 182
 image: img/blk-sdow-web.webp
 image_alt: "CO_SDOWRITE in the editor"
 generator: tools/docs_export.py

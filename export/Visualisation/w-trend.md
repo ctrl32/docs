@@ -2,8 +2,8 @@
 title: "Trends and alarms: trend"
 slug: w-trend
 section: "Visualisation"
-order: 70
-sidebar_position: 70
+order: 71
+sidebar_position: 71
 image: img/gallery-trend.webp
 image_alt: "The trend widget on a screen"
 generator: tools/docs_export.py

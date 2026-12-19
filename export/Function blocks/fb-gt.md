@@ -2,8 +2,8 @@
 title: "Comparison: GT"
 slug: fb-gt
 section: "Function blocks"
-order: 166
-sidebar_position: 166
+order: 167
+sidebar_position: 167
 image: img/blk-gt-ld.webp
 image_alt: "GT in the editor"
 generator: tools/docs_export.py

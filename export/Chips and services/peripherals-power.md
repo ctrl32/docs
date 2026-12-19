@@ -2,8 +2,8 @@
 title: "Power and energy"
 slug: peripherals-power
 section: "Chips and services"
-order: 334
-sidebar_position: 334
+order: 335
+sidebar_position: 335
 generator: tools/docs_export.py
 ---
 

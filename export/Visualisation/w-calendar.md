@@ -2,8 +2,8 @@
 title: "Controls: calendar"
 slug: w-calendar
 section: "Visualisation"
-order: 52
-sidebar_position: 52
+order: 53
+sidebar_position: 53
 image: img/wl-calendar.webp
 image_alt: "The calendar widget on a screen"
 generator: tools/docs_export.py

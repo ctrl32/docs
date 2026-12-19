@@ -2,8 +2,8 @@
 title: "Geometry: Rotate"
 slug: vision-rotate
 section: "Vision"
-order: 220
-sidebar_position: 220
+order: 221
+sidebar_position: 221
 image: img/vbc-rotate.webp
 image_alt: "The Rotate block on the Vision canvas"
 generator: tools/docs_export.py

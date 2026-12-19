@@ -2,8 +2,8 @@
 title: "Comparison: EQ"
 slug: fb-eq
 section: "Function blocks"
-order: 170
-sidebar_position: 170
+order: 171
+sidebar_position: 171
 image: img/blk-eq-ld.webp
 image_alt: "EQ in the editor"
 generator: tools/docs_export.py

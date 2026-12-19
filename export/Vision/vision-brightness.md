@@ -2,8 +2,8 @@
 title: "Measurements: Brightness"
 slug: vision-brightness
 section: "Vision"
-order: 280
-sidebar_position: 280
+order: 281
+sidebar_position: 281
 image: img/vbc-brightness.webp
 image_alt: "The Brightness block on the Vision canvas"
 generator: tools/docs_export.py

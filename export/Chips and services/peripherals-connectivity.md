@@ -2,8 +2,8 @@
 title: "Cellular modems"
 slug: peripherals-connectivity
 section: "Chips and services"
-order: 335
-sidebar_position: 335
+order: 336
+sidebar_position: 336
 generator: tools/docs_export.py
 ---
 

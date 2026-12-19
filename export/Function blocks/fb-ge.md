@@ -2,8 +2,8 @@
 title: "Comparison: GE"
 slug: fb-ge
 section: "Function blocks"
-order: 167
-sidebar_position: 167
+order: 168
+sidebar_position: 168
 image: img/blk-ge-ld.webp
 image_alt: "GE in the editor"
 generator: tools/docs_export.py

@@ -2,8 +2,8 @@
 title: "Controls: switch"
 slug: w-switch
 section: "Visualisation"
-order: 40
-sidebar_position: 40
+order: 41
+sidebar_position: 41
 image: img/gallery-controls.webp
 image_alt: "The switch widget on a screen"
 generator: tools/docs_export.py

@@ -2,8 +2,8 @@
 title: "Home automation: ASTRO"
 slug: home-astro
 section: "Function blocks"
-order: 205
-sidebar_position: 205
+order: 206
+sidebar_position: 206
 generator: tools/docs_export.py
 ---
 

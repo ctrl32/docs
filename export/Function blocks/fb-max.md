@@ -2,8 +2,8 @@
 title: "Maths: MAX"
 slug: fb-max
 section: "Function blocks"
-order: 163
-sidebar_position: 163
+order: 164
+sidebar_position: 164
 image: img/blk-max-ld.webp
 image_alt: "MAX in the editor"
 generator: tools/docs_export.py

@@ -2,8 +2,8 @@
 title: "Filters: Sharpen"
 slug: vision-sharpen
 section: "Vision"
-order: 241
-sidebar_position: 241
+order: 242
+sidebar_position: 242
 image: img/vbc-sharpen.webp
 image_alt: "The Sharpen block on the Vision canvas"
 generator: tools/docs_export.py

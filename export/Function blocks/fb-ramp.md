@@ -2,8 +2,8 @@
 title: "Signal handling: RAMP"
 slug: fb-ramp
 section: "Function blocks"
-order: 175
-sidebar_position: 175
+order: 176
+sidebar_position: 176
 image: img/blk-ramp-ld.webp
 image_alt: "RAMP in the editor"
 generator: tools/docs_export.py

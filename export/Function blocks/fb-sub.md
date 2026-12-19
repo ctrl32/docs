@@ -2,8 +2,8 @@
 title: "Maths: SUB"
 slug: fb-sub
 section: "Function blocks"
-order: 159
-sidebar_position: 159
+order: 160
+sidebar_position: 160
 image: img/blk-sub-ld.webp
 image_alt: "SUB in the editor"
 generator: tools/docs_export.py

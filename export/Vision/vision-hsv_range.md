@@ -2,8 +2,8 @@
 title: "Colour: Colour range"
 slug: vision-hsv_range
 section: "Vision"
-order: 230
-sidebar_position: 230
+order: 231
+sidebar_position: 231
 image: img/vbc-hsv_range.webp
 image_alt: "The Colour range block on the Vision canvas"
 generator: tools/docs_export.py

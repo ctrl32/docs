@@ -2,8 +2,8 @@
 title: "Controls: roller"
 slug: w-roller
 section: "Visualisation"
-order: 47
-sidebar_position: 47
+order: 48
+sidebar_position: 48
 image: img/wl-roller.webp
 image_alt: "The roller widget on a screen"
 generator: tools/docs_export.py

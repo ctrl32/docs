@@ -2,8 +2,8 @@
 title: "Measurements: Fill level"
 slug: vision-level
 section: "Vision"
-order: 292
-sidebar_position: 292
+order: 293
+sidebar_position: 293
 image: img/vbc-level.webp
 image_alt: "The Fill level block on the Vision canvas"
 generator: tools/docs_export.py

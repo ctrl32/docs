@@ -2,8 +2,8 @@
 title: "Boolean: RS"
 slug: fb-rs
 section: "Function blocks"
-order: 153
-sidebar_position: 153
+order: 154
+sidebar_position: 154
 image: img/blk-rs-ld.webp
 image_alt: "RS in the editor"
 generator: tools/docs_export.py

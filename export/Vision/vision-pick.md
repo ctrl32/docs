@@ -2,8 +2,8 @@
 title: "Finding objects: Pick object"
 slug: vision-pick
 section: "Vision"
-order: 268
-sidebar_position: 268
+order: 269
+sidebar_position: 269
 image: img/vbc-pick.webp
 image_alt: "The Pick object block on the Vision canvas"
 generator: tools/docs_export.py

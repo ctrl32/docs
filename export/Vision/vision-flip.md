@@ -2,8 +2,8 @@
 title: "Geometry: Flip"
 slug: vision-flip
 section: "Vision"
-order: 222
-sidebar_position: 222
+order: 223
+sidebar_position: 223
 image: img/vbc-flip.webp
 image_alt: "The Flip block on the Vision canvas"
 generator: tools/docs_export.py

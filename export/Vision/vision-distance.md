@@ -2,8 +2,8 @@
 title: "Shapes: Distance map"
 slug: vision-distance
 section: "Vision"
-order: 258
-sidebar_position: 258
+order: 259
+sidebar_position: 259
 image: img/vbc-distance.webp
 image_alt: "The Distance map block on the Vision canvas"
 generator: tools/docs_export.py

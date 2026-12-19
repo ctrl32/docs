@@ -2,8 +2,8 @@
 title: "Timers: TP"
 slug: fb-tp
 section: "Function blocks"
-order: 146
-sidebar_position: 146
+order: 147
+sidebar_position: 147
 image: img/blk-tp-ld.webp
 image_alt: "TP in the editor"
 generator: tools/docs_export.py

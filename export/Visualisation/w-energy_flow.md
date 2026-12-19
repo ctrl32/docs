@@ -2,8 +2,8 @@
 title: "Charts: energy_flow"
 slug: w-energy_flow
 section: "Visualisation"
-order: 73
-sidebar_position: 73
+order: 74
+sidebar_position: 74
 image: img/wl-energy_flow.webp
 image_alt: "The energy_flow widget on a screen"
 generator: tools/docs_export.py

@@ -2,8 +2,8 @@
 title: "Colour: One channel"
 slug: vision-channel
 section: "Vision"
-order: 234
-sidebar_position: 234
+order: 235
+sidebar_position: 235
 image: img/vbc-channel.webp
 image_alt: "The One channel block on the Vision canvas"
 generator: tools/docs_export.py

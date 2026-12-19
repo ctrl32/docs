@@ -2,8 +2,8 @@
 title: "Indicators: gauge"
 slug: w-gauge
 section: "Visualisation"
-order: 57
-sidebar_position: 57
+order: 58
+sidebar_position: 58
 image: img/gallery-indicators.webp
 image_alt: "The gauge widget on a screen"
 generator: tools/docs_export.py

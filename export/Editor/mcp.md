@@ -2,8 +2,8 @@
 title: "The AI assistant (MCP)"
 slug: mcp
 section: "Editor"
-order: 16
-sidebar_position: 16
+order: 17
+sidebar_position: 17
 generator: tools/docs_export.py
 ---
 

@@ -2,8 +2,8 @@
 title: "Comparison"
 slug: blocks-compare
 section: "Function blocks"
-order: 89
-sidebar_position: 89
+order: 90
+sidebar_position: 90
 generator: tools/docs_export.py
 ---
 

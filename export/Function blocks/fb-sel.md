@@ -2,8 +2,8 @@
 title: "Comparison: SEL"
 slug: fb-sel
 section: "Function blocks"
-order: 171
-sidebar_position: 171
+order: 172
+sidebar_position: 172
 image: img/blk-sel-ld.webp
 image_alt: "SEL in the editor"
 generator: tools/docs_export.py

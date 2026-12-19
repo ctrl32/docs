@@ -2,8 +2,8 @@
 title: "Licensing"
 slug: licensing
 section: "About"
-order: 348
-sidebar_position: 348
+order: 349
+sidebar_position: 349
 generator: tools/docs_export.py
 ---
 

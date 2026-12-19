@@ -2,8 +2,8 @@
 title: "Trends and alarms"
 slug: widgets-data
 section: "Visualisation"
-order: 26
-sidebar_position: 26
+order: 27
+sidebar_position: 27
 generator: tools/docs_export.py
 ---
 

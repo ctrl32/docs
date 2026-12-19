@@ -2,8 +2,8 @@
 title: "Ready tools: Presence"
 slug: vision-presence
 section: "Vision"
-order: 299
-sidebar_position: 299
+order: 300
+sidebar_position: 300
 image: img/vbc-presence.webp
 image_alt: "The Presence block on the Vision canvas"
 generator: tools/docs_export.py

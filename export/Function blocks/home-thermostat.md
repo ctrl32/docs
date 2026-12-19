@@ -2,8 +2,8 @@
 title: "Home automation: THERMOSTAT"
 slug: home-thermostat
 section: "Function blocks"
-order: 202
-sidebar_position: 202
+order: 203
+sidebar_position: 203
 image: img/home-room.webp
 image_alt: "THERMOSTAT in the editor"
 generator: tools/docs_export.py

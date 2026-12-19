@@ -2,8 +2,8 @@
 title: "Containers: window"
 slug: w-window
 section: "Visualisation"
-order: 34
-sidebar_position: 34
+order: 35
+sidebar_position: 35
 image: img/wl-window.webp
 image_alt: "The window widget on a screen"
 generator: tools/docs_export.py

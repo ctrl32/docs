@@ -2,8 +2,8 @@
 title: "Controls: joystick"
 slug: w-joystick
 section: "Visualisation"
-order: 54
-sidebar_position: 54
+order: 55
+sidebar_position: 55
 image: img/wl-joystick.webp
 image_alt: "The joystick widget on a screen"
 generator: tools/docs_export.py

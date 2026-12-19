@@ -2,8 +2,8 @@
 title: "Controls: dropdown"
 slug: w-dropdown
 section: "Visualisation"
-order: 46
-sidebar_position: 46
+order: 47
+sidebar_position: 47
 image: img/wl-dropdown.webp
 image_alt: "The dropdown widget on a screen"
 generator: tools/docs_export.py

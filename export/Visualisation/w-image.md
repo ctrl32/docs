@@ -2,8 +2,8 @@
 title: "Images and icons: image"
 slug: w-image
 section: "Visualisation"
-order: 62
-sidebar_position: 62
+order: 63
+sidebar_position: 63
 image: img/gallery-graphics.webp
 image_alt: "The image widget on a screen"
 generator: tools/docs_export.py

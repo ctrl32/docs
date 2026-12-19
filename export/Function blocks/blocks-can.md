@@ -2,8 +2,8 @@
 title: "CANopen blocks"
 slug: blocks-can
 section: "Function blocks"
-order: 140
-sidebar_position: 140
+order: 141
+sidebar_position: 141
 generator: tools/docs_export.py
 ---
 

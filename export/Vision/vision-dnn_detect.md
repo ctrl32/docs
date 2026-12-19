@@ -2,8 +2,8 @@
 title: "Learned models: Detect (model)"
 slug: vision-dnn_detect
 section: "Vision"
-order: 305
-sidebar_position: 305
+order: 306
+sidebar_position: 306
 image: img/vbc-dnn_detect.webp
 image_alt: "The Detect (model) block on the Vision canvas"
 generator: tools/docs_export.py

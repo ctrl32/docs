@@ -2,8 +2,8 @@
 title: "Finding objects: Find markers"
 slug: vision-aruco
 section: "Vision"
-order: 276
-sidebar_position: 276
+order: 277
+sidebar_position: 277
 image: img/vbc-aruco.webp
 image_alt: "The Find markers block on the Vision canvas"
 generator: tools/docs_export.py

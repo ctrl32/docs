@@ -2,8 +2,8 @@
 title: "OPC UA"
 slug: opcua
 section: "Protocols"
-order: 320
-sidebar_position: 320
+order: 321
+sidebar_position: 321
 generator: tools/docs_export.py
 ---
 

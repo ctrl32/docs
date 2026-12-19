@@ -2,8 +2,8 @@
 title: "Measurements: White share"
 slug: vision-white_ratio
 section: "Vision"
-order: 281
-sidebar_position: 281
+order: 282
+sidebar_position: 282
 image: img/vbc-white_ratio.webp
 image_alt: "The White share block on the Vision canvas"
 generator: tools/docs_export.py
