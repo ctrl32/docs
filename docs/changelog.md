@@ -8,6 +8,53 @@ Versions are plain numbers in the form `generation.feature.build`:
 the last field counts builds, the middle one grows with new
 capabilities, the first one practically never moves.
 
+## 1.19.000
+
+A new line: the runtimes are built again, so update the runtime of each
+device (over the network or over USB, as always -
+[Download to the board](deploy.md)).
+
+- **A screen element's properties are one table.** Property on the
+  left, value on the right, in categories that fold: Position, Content,
+  Graphics, Element, Dynamics, Events, Access. A filter above the table
+  finds a property by name.
+- **Dynamics - a property from a variable.** Visible, locked and blink
+  from a BOOL; the background, the text and the frame colour through a
+  table of values and colours with a swatch for each, blended between
+  the values when asked; the alarm state with its own three colours;
+  the text from a table, from a STRING, or with one placeholder
+  (`%.1f`) in the element's own text; position and size, scale, the
+  size of the text and the width of a line.
+- **Events.** A Tap and a Toggle row for the two commonest buttons;
+  under them, what a press, a release, a click, a hold (with its own
+  time) or a change of a variable does: set, reset, toggle, write, add,
+  open a screen, go back, load a recipe, log in, log out.
+- **Access.** Three user levels, each with a PIN
+  (Project > Users and access). An element has the level that may
+  operate it and the level that sees it; the panel and the browser ask
+  for the PIN on a pad of their own.
+- **CANopen on an ESP32 without a display.** The master with its
+  devices and PDO variables, axes on CAN and on SPI motion chips, the
+  slave role and plain CAN frames run there as they do on an ESP32 with
+  a display; on an ESP32-P4 without a display also the +7 client.
+- **A variable on an object the device receives is sent.** A variable
+  mapped into a device's receive PDO goes out when it changes and at
+  least ten times a second.
+- **A CANopen device that stops answering is said.** The diagnostic
+  buffer names it, its variables hold their last values, and the system
+  variable `SYS.CAN_NODES_OK` is FALSE until every device answers again.
+- **Capacities.** Sixteen CANopen devices on a board (four on the
+  smallest class, 64 on Linux); 64 Modbus variables on a board, 32 on a
+  node, 1024 on Linux. The editor refuses a project above them.
+- **A write-only Modbus register is written.** A writable variable
+  whose register the device refuses to read gets its value written.
+- **The block CO_SDOREAD reads its object at start-up** into its output
+  variable.
+- **The editor refuses what a device cannot do, by name.** A project
+  that asks a runtime for something it does not carry no longer builds
+  with a part that never runs: the build stops and names the part.
+- A project made before this version opens and runs as it did.
+
 ## 1.18.001
 
 An editor release inside the line: the runtimes stay as they are.
