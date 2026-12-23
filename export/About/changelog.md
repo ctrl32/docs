@@ -17,6 +17,42 @@ Versions are plain numbers in the form `generation.feature.build`:
 the last field counts builds, the middle one grows with new
 capabilities, the first one practically never moves.
 
+## 1.20.000
+
+A new line: the runtimes are built again, so update the runtime of each
+device (over the network or over USB, as always -
+[Download to the board](/docs/deployment/deploy/)).
+
+- **Copy elements between screens, duplicate a screen.** Ctrl+C and
+  Ctrl+V on the canvas (and two buttons on its toolbar) carry the
+  selected elements to another screen with their dynamics and events;
+  Duplicate in a screen's menu makes a copy of the whole screen.
+- **Online after a download.** After a download the editor goes online
+  by itself once the device answers again. The Online button has two
+  states, and the first edit of the program ends the online state
+  instead of asking for a download.
+- **A click sent once.** A press on a screen control while the editor
+  is online is sent when the connection is free or not at all - clicks
+  no longer pile up and arrive in a row.
+- **The access level is held by the device.** A browser that has not
+  entered the PIN cannot write a variable a protected control writes.
+- **Retentive variables are checked when they are made.** A retentive
+  list takes internal variables only and no more than the board keeps:
+  16 variables on an ESP32 without an EEPROM or FRAM, 64 words with
+  one. The build refuses the rest by name.
+- **The first program can be renamed**, and a text program that names
+  the renamed program follows it.
+- **Properties and the Toolbox follow the click.** A screen picked in
+  the device tree shows its properties; the Toolbox shows elements for
+  a screen and blocks for a ladder or FBD page, whichever was clicked
+  last.
+- **CANopen and Modbus.** A variable on an object a device receives is
+  sent; an unsigned object is marked on the device's page; a node that
+  stops answering is said and `SYS.CAN_NODES_OK` goes FALSE; a device
+  that refuses a read of a writable register gets the value written.
+- **A silent I2C chip or a stuck bus is said once** in the diagnostic
+  buffer and no longer fills the console.
+
 ## 1.19.000
 
 A new line: the runtimes are built again, so update the runtime of each
