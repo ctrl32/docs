@@ -65,6 +65,30 @@ installation shadowing the fresh files — reinstall with the current
 installer (it removes the leftover locations itself) and the dialog
 offers the right build.
 
+### The board takes a runtime but no program ("Upload failed")
+
+The program on the board uses a pin of the **service console** - the
+line the download over USB and the online watch travel on. The runtime
+is written another way, so it still goes in; a program does not, and
+removing the thing from the project does not help, because the old
+program on the board still holds the pin.
+
+**Tools → Erase device** puts it right: pick the port, choose
+**Program**, confirm. The board restarts without a project and takes
+one again. The other two choices erase the stored values as well, or the
+whole flash (the board then needs *Flash runtime* first). If the board
+does not answer, hold BOOT, press and release RESET, and try again.
+
+The editor no longer lets a project take these pins:
+
+| Processor | Console pins |
+|---|---|
+| ESP32 | GPIO 1, 3 |
+| ESP32-S3 | GPIO 43, 44 (19, 20 on a board whose console is the chip's own USB) |
+| ESP32-P4 | GPIO 37, 38 |
+| ESP32-C3 | GPIO 18, 19 |
+| ESP32-C6 | GPIO 12, 13 |
+
 ### The board refused the pack ("invalid pack")
 
 The pack failed verification — most often **the target board does not

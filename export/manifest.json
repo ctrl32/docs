@@ -2593,7 +2593,7 @@
       "section": "Protocols",
       "order": 322,
       "file": "Protocols/adding-peripherals.md",
-      "bytes": 896
+      "bytes": 1967
     },
     {
       "slug": "drives",
@@ -2785,7 +2785,7 @@
       "section": "Operation",
       "order": 346,
       "file": "Operation/troubleshooting.md",
-      "bytes": 6132
+      "bytes": 7141
     },
     {
       "slug": "about",
@@ -2833,7 +2833,7 @@
       "section": "About",
       "order": 352,
       "file": "About/changelog.md",
-      "bytes": 146769
+      "bytes": 147728
     }
   ],
   "assets": [

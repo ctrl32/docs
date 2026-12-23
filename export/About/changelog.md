@@ -17,6 +17,24 @@ Versions are plain numbers in the form `generation.feature.build`:
 the last field counts builds, the middle one grows with new
 capabilities, the first one practically never moves.
 
+## 1.21.000
+
+A new line: the runtimes are built again, so update the runtime of each
+device (over the network or over USB, as always -
+[Download to the board](/docs/deployment/deploy/)).
+
+- **A second I2C bus.** A board with two I2C buses shows two nodes in
+  the device tree, I2C and I2C 2; a chip sits on the bus it was added
+  to, and the same address may be used once on each. On an ESP32, an
+  ESP32-S3 and an ESP32-P4 - [Adding peripherals](/docs/buses/adding-peripherals/).
+- **Erase device.** Tools → Erase device erases the program, the
+  program and the stored values, or the whole flash of an ESP32 board.
+  It works on a board that no longer takes a program.
+- **The console's pins stay the console's.** A project can no longer
+  put an LED strip, an output or a bus on the pins the download over USB
+  travels on - the build names the pin, and the pin lists do not offer
+  it. [Troubleshooting](/docs/operation/troubleshooting/) has the list.
+
 ## 1.20.000
 
 A new line: the runtimes are built again, so update the runtime of each
