@@ -16,8 +16,8 @@ A switch that shows a state and changes it, optionally one bit of an integer.
 | Property | Type | Default | Meaning |
 |:---|:---:|:---:|:---|
 | `tag` | variable | required | what it writes |
-| `label_on` | text | `ON` | text in the on position |
-| `label_off` | text | `OFF` | text in the off position |
+| `label_on` | text | `` | the word shown beside the knob in the on position; absent = none |
+| `label_off` | text | `` | the word shown beside the knob in the off position; absent = none |
 | `bit` | integer | `-1` | which bit of an integer; -1 = the whole value |
 
 Every widget also has its place (`x`, `y`, `w`, `h`), a `style`, `visible_if` / `enabled_if` and the state colours and motion of [States and motion](states-motion.md) - see the [Property reference](widgets.md).

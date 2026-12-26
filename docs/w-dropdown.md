@@ -17,6 +17,7 @@ The chosen option in a box; a tap opens the list and a pick writes the option's 
 |:---|:---:|:---:|:---|
 | `tag` | variable | required | the number of the chosen option |
 | `options` | text | required | one option per line |
+| `direction` | one of `auto` / `down` / `up` | `auto` | where the list opens: auto (absent - where it fits), down or up |
 | `font` | font | - | how the text is drawn |
 
 Every widget also has its place (`x`, `y`, `w`, `h`), a `style`, `visible_if` / `enabled_if` and the state colours and motion of [States and motion](states-motion.md) - see the [Property reference](widgets.md).

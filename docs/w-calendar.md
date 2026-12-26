@@ -16,6 +16,7 @@ A month; the variable holds a date as one number YYYYMMDD.
 | Property | Type | Default | Meaning |
 |:---|:---:|:---:|:---|
 | `tag` | variable | required | the date as a number YYYYMMDD (a DINT) |
+| `marks` | list | - | days that wear a dot, each a date written YYYYMMDD |
 | `font` | font | - | how the days are drawn |
 
 Every widget also has its place (`x`, `y`, `w`, `h`), a `style`, `visible_if` / `enabled_if` and the state colours and motion of [States and motion](states-motion.md) - see the [Property reference](widgets.md).

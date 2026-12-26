@@ -27,6 +27,7 @@ A round knob: drag along the track to set a value read at a glance.
 | `start_angle` | integer | `135` | where the track starts, degrees (0 = 3 o'clock, clockwise) |
 | `sweep` | integer | `270` | how long the track is, degrees |
 | `thickness` | integer | `0` | the track's width; 0 = from the size |
+| `mode` | one of `normal` / `reverse` / `symmetrical` | `normal` | where the value's arc grows from: normal (the start), reverse (the far end) or symmetrical (the middle of the track) |
 | `show_value` | yes / no | yes | the number in the middle |
 | `font` | font | - | how the number is drawn |
 

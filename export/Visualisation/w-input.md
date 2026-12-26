@@ -22,7 +22,7 @@ A field that opens the board's own keypad to type a value within limits.
 | Property | Type | Default | Meaning |
 |:---|:---:|:---:|:---|
 | `tag` | variable | required | what it writes |
-| `keypad` | one of `numeric` / `integer` / `alphanumeric` / `password` | - | which keypad opens: numeric, integer, alphanumeric or password |
+| `keypad` | one of `numeric` / `integer` / `alphanumeric` / `password` | - | which keypad opens: numeric (absent), integer (whole numbers, no point), alphanumeric (the text keyboard, a STRING variable) or password (typed and shown as stars, on a number or a STRING) |
 | `min` | number | - | the lowest accepted value, in the variable's unit |
 | `max` | number | - | the highest accepted value, in the variable's unit |
 | `title` | text | - | shown above the keypad |

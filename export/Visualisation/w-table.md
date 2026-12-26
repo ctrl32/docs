@@ -22,6 +22,7 @@ Rows of cells, a row with a variable showing its live value as the last cell.
 | Property | Type | Default | Meaning |
 |:---|:---:|:---:|:---|
 | `header` | text | - | the first row, cells separated by a vertical bar |
+| `widths` | list | - | a weight 1-15 a column, e.g. [3, 1, 1]; absent = by what the cells carry |
 | `rows` | list | - | the rows: cells and an optional tag |
 | `font` | font | - | how the cells are drawn |
 
@@ -43,6 +44,10 @@ Several values that belong together — the rooms of a house, the axes
 of a gantry, the zones of an oven — read faster as a table than as the
 same number of separate value widgets, and cost one widget instead of
 ten.
+
+A table with more rows than fit its height scrolls under a finger, a
+row at a time; the header stays and a thumb at the right edge shows
+where the view is.
 
 ```yaml
 - type: table

@@ -18,6 +18,9 @@ Text over several lines, wrapped at the widget's width.
 | `text` | text | - | what it shows |
 | `tag` | variable | - | a text (STRING) variable to show instead - a Linux device |
 | `editable` | yes / no | no | a tap opens the keyboard |
+| `password` | yes / no | no | true = a star a character, and the keyboard starts empty |
+| `placeholder` | text | - | a text shown dimmed while the variable is empty |
+| `max_length` | integer | - | the most characters the keyboard takes, 1-64 |
 | `align` | one of `left` / `center` / `right` | `left` | how each line sits |
 | `font` | font | - | how the text is drawn |
 

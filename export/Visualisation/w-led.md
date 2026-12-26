@@ -27,7 +27,7 @@ A lamp: one variable, two colours, immediately readable.
 | `tag` | variable | required | what it follows |
 | `color_on` | colour | - | the colour when the value is true |
 | `color_off` | colour | - | the colour when it is not |
-| `blink_hz` | number | `0.0` | blink rate; 0 = steady |
+| `blink_hz` | number | `0.0` | blink rate while lit, 0-10 Hz; 0 = steady |
 | `bit` | integer | `-1` | which bit of an integer; -1 = the whole value |
 
 Every widget also has its place (`x`, `y`, `w`, `h`), a `style`, `visible_if` / `enabled_if` and the state colours and motion of [States and motion](/docs/visualisation/states-motion/) - see the [Property reference](/docs/visualisation/widgets/).

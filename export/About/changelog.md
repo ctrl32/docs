@@ -17,6 +17,31 @@ Versions are plain numbers in the form `generation.feature.build`:
 the last field counts builds, the middle one grows with new
 capabilities, the first one practically never moves.
 
+## 1.22.000
+
+A new line: the runtimes are built again, so update the runtime of each
+device (over the network or over USB, as always -
+[Download to the board](/docs/deployment/deploy/)). **Update the editor first**: a
+runtime of this line takes a program and a runtime over the network
+only from an editor of this line.
+
+- **A device takes nothing from another website.** A page of another
+  website, open in a browser that reaches a device, could send it a
+  runtime or a program. Every runtime now refuses a request that a web
+  page sent, opens the WEBview connection for its own page alone, and
+  closes a browser's connection to the service console. Switching
+  network upload off in the project now also closes the runtime update,
+  on every device - [Network and security](/docs/about/security/). Updating every
+  device is recommended.
+- **Lists.** A list can give every item a row of one height and can
+  stop where the finger left it; in the browser a list now follows the
+  finger and the wheel - [List](/docs/visualisation/w-list/).
+- **A picture in one colour.** An image can be drawn at a scale and a
+  PNG with transparency can be tinted - [Image](/docs/visualisation/w-image/).
+- **A trend's numbers beside the plot.** With the axis on, the range
+  stands in a strip of its own, left of the curves -
+  [Trend](/docs/visualisation/w-trend/).
+
 ## 1.21.000
 
 A new line: the runtimes are built again, so update the runtime of each

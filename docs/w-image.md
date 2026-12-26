@@ -16,7 +16,10 @@ A bitmap from the project's assets, for what only a picture can say.
 | Property | Type | Default | Meaning |
 |:---|:---:|:---:|:---|
 | `src` | image_ref | required | which picture |
-| `tint` | colour | - | recolour it |
+| `tag` | variable | - | a variable that switches the picture |
+| `src_active` | image_ref | - | the picture while the variable is on |
+| `scale` | int | - | its size in percent of its own, 10 to 800 (100) |
+| `tint` | colour | - | the one colour a PNG with transparency is drawn in |
 
 Every widget also has its place (`x`, `y`, `w`, `h`), a `style`, `visible_if` / `enabled_if` and the state colours and motion of [States and motion](states-motion.md) - see the [Property reference](widgets.md).
 
@@ -34,7 +37,13 @@ Use images for what only a picture can say — a diagram with the
 sensors marked on it, a photograph of the part being handled. For
 symbols, an `icon` is smaller, sharper and recolourable.
 
-`tint` recolours the picture — one asset, several meanings. An image
+`tint` draws a PNG that has transparency in one colour — every pixel
+takes the colour and keeps its own transparency, so one mask serves
+several meanings; a tinted picture is drawn at its own size. `scale`
+draws it larger or smaller than it is, about the middle of the element
+and cut at its edges; a picture drawn larger shows its pixels, so keep
+the asset at the size it is mostly shown. A board without the memory
+to hold the decoded picture draws it at its own size. An image
 can be turned by `rotate:`. The project's images are also what the
 boot splash on the HMIview page shows (see [HMIview](hmiview.md)).
 

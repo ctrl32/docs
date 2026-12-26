@@ -265,7 +265,7 @@
       "section": "Visualisation",
       "order": 31,
       "file": "Visualisation/w-list.md",
-      "bytes": 1074
+      "bytes": 1194
     },
     {
       "slug": "w-tabs",
@@ -289,7 +289,7 @@
       "section": "Visualisation",
       "order": 34,
       "file": "Visualisation/w-tileview.md",
-      "bytes": 1797
+      "bytes": 2098
     },
     {
       "slug": "w-window",
@@ -305,7 +305,7 @@
       "section": "Visualisation",
       "order": 36,
       "file": "Visualisation/w-label.md",
-      "bytes": 2460
+      "bytes": 2719
     },
     {
       "slug": "w-value",
@@ -313,7 +313,7 @@
       "section": "Visualisation",
       "order": 37,
       "file": "Visualisation/w-value.md",
-      "bytes": 2441
+      "bytes": 2455
     },
     {
       "slug": "w-textarea",
@@ -321,7 +321,7 @@
       "section": "Visualisation",
       "order": 38,
       "file": "Visualisation/w-textarea.md",
-      "bytes": 1610
+      "bytes": 1857
     },
     {
       "slug": "w-rich_text",
@@ -345,7 +345,7 @@
       "section": "Visualisation",
       "order": 41,
       "file": "Visualisation/w-switch.md",
-      "bytes": 1983
+      "bytes": 2060
     },
     {
       "slug": "w-slider",
@@ -353,7 +353,7 @@
       "section": "Visualisation",
       "order": 42,
       "file": "Visualisation/w-slider.md",
-      "bytes": 1847
+      "bytes": 2176
     },
     {
       "slug": "w-nav",
@@ -369,7 +369,7 @@
       "section": "Visualisation",
       "order": 44,
       "file": "Visualisation/w-input.md",
-      "bytes": 1984
+      "bytes": 2110
     },
     {
       "slug": "w-recipe_table",
@@ -393,7 +393,7 @@
       "section": "Visualisation",
       "order": 47,
       "file": "Visualisation/w-dropdown.md",
-      "bytes": 1656
+      "bytes": 1779
     },
     {
       "slug": "w-roller",
@@ -401,7 +401,7 @@
       "section": "Visualisation",
       "order": 48,
       "file": "Visualisation/w-roller.md",
-      "bytes": 1384
+      "bytes": 1467
     },
     {
       "slug": "w-spinbox",
@@ -425,7 +425,7 @@
       "section": "Visualisation",
       "order": 51,
       "file": "Visualisation/w-arc.md",
-      "bytes": 1788
+      "bytes": 1975
     },
     {
       "slug": "w-menu",
@@ -441,7 +441,7 @@
       "section": "Visualisation",
       "order": 53,
       "file": "Visualisation/w-calendar.md",
-      "bytes": 1477
+      "bytes": 1553
     },
     {
       "slug": "w-wheel",
@@ -465,7 +465,7 @@
       "section": "Visualisation",
       "order": 56,
       "file": "Visualisation/w-led.md",
-      "bytes": 2641
+      "bytes": 2660
     },
     {
       "slug": "w-bar",
@@ -473,7 +473,7 @@
       "section": "Visualisation",
       "order": 57,
       "file": "Visualisation/w-bar.md",
-      "bytes": 1755
+      "bytes": 1925
     },
     {
       "slug": "w-gauge",
@@ -481,7 +481,7 @@
       "section": "Visualisation",
       "order": 58,
       "file": "Visualisation/w-gauge.md",
-      "bytes": 2520
+      "bytes": 2424
     },
     {
       "slug": "w-table",
@@ -489,7 +489,7 @@
       "section": "Visualisation",
       "order": 59,
       "file": "Visualisation/w-table.md",
-      "bytes": 1714
+      "bytes": 1970
     },
     {
       "slug": "w-scale",
@@ -513,7 +513,7 @@
       "section": "Visualisation",
       "order": 62,
       "file": "Visualisation/w-qrcode.md",
-      "bytes": 1171
+      "bytes": 1307
     },
     {
       "slug": "w-image",
@@ -521,7 +521,7 @@
       "section": "Visualisation",
       "order": 63,
       "file": "Visualisation/w-image.md",
-      "bytes": 1833
+      "bytes": 2491
     },
     {
       "slug": "w-icon",
@@ -529,7 +529,7 @@
       "section": "Visualisation",
       "order": 64,
       "file": "Visualisation/w-icon.md",
-      "bytes": 2163
+      "bytes": 2280
     },
     {
       "slug": "w-logo",
@@ -585,7 +585,7 @@
       "section": "Visualisation",
       "order": 71,
       "file": "Visualisation/w-trend.md",
-      "bytes": 2628
+      "bytes": 2867
     },
     {
       "slug": "w-alarm_table",
@@ -2817,7 +2817,7 @@
       "section": "About",
       "order": 350,
       "file": "About/security.md",
-      "bytes": 5120
+      "bytes": 6098
     },
     {
       "slug": "third-party",
@@ -2833,7 +2833,7 @@
       "section": "About",
       "order": 352,
       "file": "About/changelog.md",
-      "bytes": 147728
+      "bytes": 149086
     }
   ],
   "assets": [

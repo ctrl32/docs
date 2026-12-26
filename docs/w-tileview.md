@@ -17,6 +17,9 @@ Pages switched by a swipe to the left or right, with a dot for each page.
 |:---|:---:|:---:|:---|
 | `tag` | variable | - | the number of the page shown |
 | `active` | integer | `0` | the page shown first, without a variable |
+| `titles` | list | - | a title a page: a tab bar replaces the dots and a tap on a title opens its page |
+| `bar` | one of `top` / `bottom` | `top` | where the tab bar sits: top (the pages move down by its height) or bottom |
+| `bar_height` | integer | `40` | the height of the tab bar, 16-120 (40) |
 
 Every widget also has its place (`x`, `y`, `w`, `h`), a `style`, `visible_if` / `enabled_if` and the state colours and motion of [States and motion](states-motion.md) - see the [Property reference](widgets.md).
 

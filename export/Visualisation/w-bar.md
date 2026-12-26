@@ -24,7 +24,8 @@ A proportion at a glance: where a value sits in its range.
 | `tag` | variable | required | the value |
 | `min` | number | `0.0` | the bottom of the range it spans |
 | `max` | number | `100.0` | the top of the range it spans |
-| `orientation` | one of `vertical` / `horizontal` | - | which way it fills: vertical or horizontal |
+| `orientation` | one of `vertical` / `horizontal` | - | which way it fills: vertical (from the bottom up) or horizontal; absent = by its shape (taller than wide stands) |
+| `tag_low` | variable | - | a range: the variable where the fill starts (`tag` is where it ends) |
 
 Every widget also has its place (`x`, `y`, `w`, `h`), a `style`, `visible_if` / `enabled_if` and the state colours and motion of [States and motion](/docs/visualisation/states-motion/) - see the [Property reference](/docs/visualisation/widgets/).
 

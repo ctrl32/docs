@@ -18,12 +18,13 @@ A chart of how values have behaved, sampled in the board.
 | `series` | list | - | the traces |
 | `timespan_s` | integer | `300` | how much time is shown, seconds |
 | `sample_ms` | integer | `1000` | how often a point is taken |
-| `autoscale` | yes / no | yes | fit the vertical axis to the data |
+| `autoscale` | yes / no | no | true = the vertical range follows what the curves hold; absent = min and max |
 | `min` | number | - | fixed axis bottom when autoscale is off |
 | `max` | number | - | fixed axis top when autoscale is off |
-| `grid` | yes / no | yes | draw gridlines |
-| `show_legend` | yes / no | yes | name the traces |
-| `scroll_mode` | yes / no | yes | scroll, rather than wrap around |
+| `grid` | yes / no | yes | false = no gridlines |
+| `show_legend` | yes / no | no | true = the series' variables are named in the top right corner |
+| `axis` | yes / no | no | true = the range's numbers stand in a strip of their own, left of the plot |
+| `scroll_mode` | yes / no | yes | a drawing hint kept for older projects; it changes nothing on the screen |
 
 Every widget also has its place (`x`, `y`, `w`, `h`), a `style`, `visible_if` / `enabled_if` and the state colours and motion of [States and motion](states-motion.md) - see the [Property reference](widgets.md).
 

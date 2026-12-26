@@ -17,8 +17,8 @@ A scrolling container whose children are its rows.
 
 | Property | Type | Default | Meaning |
 |:---|:---:|:---:|:---|
-| `item_height` | integer | - | height of one row |
-| `inertia` | yes / no | yes | flick scrolling |
+| `item_height` | integer | - | above 0 every item takes one row of this height, in the items' order; 0 = the items keep their own places |
+| `inertia` | yes / no | yes | false = the list stops where the finger left it |
 
 Every widget also has its place (`x`, `y`, `w`, `h`), a `style`, `visible_if` / `enabled_if` and the state colours and motion of [States and motion](/docs/visualisation/states-motion/) - see the [Property reference](/docs/visualisation/widgets/).
 

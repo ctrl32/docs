@@ -18,6 +18,7 @@ A drum of options whose middle row is the value.
 | `tag` | variable | required | the number of the option in the middle row |
 | `options` | text | required | one option per line |
 | `rows` | integer | `3` | how many rows are visible (odd, 3 to 9) |
+| `infinite` | yes / no | no | true = past the last option comes the first again |
 | `font` | font | - | how the text is drawn |
 
 Every widget also has its place (`x`, `y`, `w`, `h`), a `style`, `visible_if` / `enabled_if` and the state colours and motion of [States and motion](states-motion.md) - see the [Property reference](widgets.md).

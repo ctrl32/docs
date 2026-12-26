@@ -19,6 +19,7 @@ Fixed text: a heading, a unit, a name beside a lamp, an instruction.
 | `font` | font | - | which face and size |
 | `align` | one of `left` / `center` / `right` | `left` | left, center or right within its rectangle |
 | `valign` | one of `top` / `center` / `bottom` | `top` | where the line sits in the rectangle's height |
+| `long` | one of `overflow` / `wrap` / `dots` / `clip` | `overflow` | what a text longer than the widget does: overflow (absent - it runs on), wrap (at the spaces, at most six lines), dots (ends in three dots) or clip (cut at the last character that fits) |
 
 Every widget also has its place (`x`, `y`, `w`, `h`), a `style`, `visible_if` / `enabled_if` and the state colours and motion of [States and motion](states-motion.md) - see the [Property reference](widgets.md).
 

@@ -19,6 +19,7 @@ A vector glyph, sharp at any size, that can switch glyph and colour with a varia
 | `color` | colour | - | how it is drawn |
 | `tag` | variable | - | switches between the two states |
 | `src_active` | icon_ref | - | the glyph when the variable is true |
+| `icon_active` | icon_ref | - | the glyph while the variable is true or not zero (`src_active` reads as the same) |
 | `color_active` | colour | - | the colour when it is true |
 
 Every widget also has its place (`x`, `y`, `w`, `h`), a `style`, `visible_if` / `enabled_if` and the state colours and motion of [States and motion](states-motion.md) - see the [Property reference](widgets.md).

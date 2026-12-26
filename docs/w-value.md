@@ -18,7 +18,7 @@ A live number, with the decimals and the unit of its variable.
 | `tag` | variable | required | what it shows |
 | `font` | font | - | which face and size |
 | `show_unit` | yes / no | yes | append the variable's unit |
-| `warn_above` | number | - | draw differently above this |
+| `warn_above` | number | - | above this the number draws in warn_color |
 | `warn_color` | colour | - | the colour to use then |
 
 Every widget also has its place (`x`, `y`, `w`, `h`), a `style`, `visible_if` / `enabled_if` and the state colours and motion of [States and motion](states-motion.md) - see the [Property reference](widgets.md).

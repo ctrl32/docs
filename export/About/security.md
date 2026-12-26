@@ -23,7 +23,8 @@ to assemble it from five others.
 | | |
 |:---|:---|
 | **WiFi** | WPA2 password, if it joins a network or makes its own access point |
-| **Network upload** | can be switched off per project |
+| **Network upload** | can be switched off per project - the program and the runtime both |
+| **Other websites** | a page of another website, open in a browser that reaches the board, cannot send it a program, a runtime or a setting, and cannot open its WEBview connection |
 | **Writes from a browser** | are commands the board may refuse, not direct writes into memory |
 | **Packs** | are checksummed and refused if they do not match the board |
 
@@ -84,11 +85,31 @@ one field, once.
 
 **Network upload** can be disabled per project (`network: { upload:
 false }`, or the checkbox in the WEBview settings). With it off, new
-screens and logic can only arrive over the cable.
+screens, new logic and a new runtime can only arrive over the cable.
 
 Worth doing for anything left running unattended: it removes the one
 network path that can change what the board does, while leaving the
 WEBview working for people who need to look at it.
+
+---
+
+## Other websites in the same browser
+
+A person who can reach a board usually has other pages open in the same
+browser. A board takes nothing from them:
+
+- a program, a runtime or a setting is taken from the editor only - a
+  request that a web page sent is refused;
+- the WEBview connection opens for the board's own page alone;
+- the service console on port 3232 closes a connection that a browser
+  opened.
+
+For that reason the WEBview has to be opened by the board's **IP
+address**, its short name or its `.local` name. Behind a public name
+with dots (`panel.example.com`) the page loads and stays disconnected.
+
+A runtime of this version takes a program and a runtime over the
+network from an editor of the same version or newer.
 
 ---
 

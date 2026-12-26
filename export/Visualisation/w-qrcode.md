@@ -22,6 +22,7 @@ A QR code of a text - typically the board's own address.
 | Property | Type | Default | Meaning |
 |:---|:---:|:---:|:---|
 | `text` | text | required | what the code carries |
+| `kind` | one of `qr` / `code128` | `qr` | qr, or code128 for a barcode (1-40 plain ASCII characters, bars over the widget's height) |
 
 Every widget also has its place (`x`, `y`, `w`, `h`), a `style`, `visible_if` / `enabled_if` and the state colours and motion of [States and motion](/docs/visualisation/states-motion/) - see the [Property reference](/docs/visualisation/widgets/).
 

@@ -18,7 +18,9 @@ A slider for a value where the approximate setting matters more than the exact n
 | `tag` | variable | required | what it writes |
 | `min` | number | `0.0` | the bottom of the range |
 | `max` | number | `100.0` | the top of the range |
-| `step` | number | `1.0` | the increment, and with it how many values a drag writes |
+| `step` | number | `0.0` | the increment the finger lands on, counted from min; 0 or absent = every position |
+| `tag_low` | variable | - | a range: the variable of a second, low knob - the nearer knob follows the finger and the low one never passes the high one |
+| `orientation` | one of `horizontal` / `vertical` | - | horizontal or vertical; absent = by its shape (taller than wide stands, min at the bottom) |
 
 Every widget also has its place (`x`, `y`, `w`, `h`), a `style`, `visible_if` / `enabled_if` and the state colours and motion of [States and motion](states-motion.md) - see the [Property reference](widgets.md).
 
