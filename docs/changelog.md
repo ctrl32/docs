@@ -8,6 +8,25 @@ Versions are plain numbers in the form `generation.feature.build`:
 the last field counts builds, the middle one grows with new
 capabilities, the first one practically never moves.
 
+## 1.23.000
+
+A new line: the runtimes are built again, so update the runtime of each
+device (over the network or over USB, as always -
+[Download to the board](deploy.md)).
+
+- **More pictures in a project.** A project can carry 256 pictures,
+  fonts and other files; it was 32. A device takes such a project with
+  a runtime of this line.
+- **Upload runtime while online.** Starting a runtime upload over USB
+  while the editor watches the device now ends the online watch and
+  waits for the port, instead of failing on a port that is in use.
+- **Fast trends in the simulation.** A trend with a sample time under
+  250 ms is recorded at its own step when the project runs in the
+  editor.
+- **Two boards with one name.** A board of your own named like a board
+  of the catalog shows its id behind the name in the New project
+  window, so the two rows can be told apart.
+
 ## 1.22.000
 
 A new line: the runtimes are built again, so update the runtime of each
