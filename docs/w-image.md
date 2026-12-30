@@ -18,7 +18,7 @@ A bitmap from the project's assets, for what only a picture can say.
 | `src` | image_ref | required | which picture |
 | `tag` | variable | - | a variable that switches the picture |
 | `src_active` | image_ref | - | the picture while the variable is on |
-| `scale` | int | - | its size in percent of its own, 10 to 800 (100) |
+| `scale` | integer | - | its size in percent of its own, 10 to 800 (100) |
 | `tint` | colour | - | the one colour a PNG with transparency is drawn in |
 
 Every widget also has its place (`x`, `y`, `w`, `h`), a `style`, `visible_if` / `enabled_if` and the state colours and motion of [States and motion](states-motion.md) - see the [Property reference](widgets.md).
