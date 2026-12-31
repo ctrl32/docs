@@ -11,7 +11,7 @@ generator: tools/docs_export.py
 
 # Widgets
 
-Schema version: **69** — the vocabulary of the project file. The compiled pack carries its own format number; error messages name whichever one they mean.
+Schema version: **77** — the vocabulary of the project file. The compiled pack carries its own format number; error messages name whichever one they mean.
 
 ## Common properties (widget_base)
 
@@ -32,6 +32,9 @@ Schema version: **69** — the vocabulary of the project file. The compiled pack
 | `state` | map — see [States and motion](/docs/visualisation/states-motion/) |  |
 | `move` | map — see [States and motion](/docs/visualisation/states-motion/) |  |
 | `rotate` | map |  |
+| `dyn` | map |  |
+| `access` | map |  |
+| `events` | list |  |
 | `animations` | list — event-bound animations |  |
 
 ## `panel`
@@ -70,6 +73,7 @@ A card that groups widgets: its fill (bg), its border (fg) and its corner radius
 | `font` | font_ref |  |
 | `align` | one of `left` / `center` / `right` | `left` |
 | `valign` | one of `top` / `center` / `bottom` | `top` |
+| `long` | one of `overflow` / `wrap` / `dots` / `clip` | `overflow` |
 
 ## `value`
 
@@ -100,8 +104,8 @@ A card that groups widgets: its fill (bg), its border (fg) and its corner radius
 | Property | Type | Default |
 |---|---|---|
 | `tag` | variable |  |
-| `label_on` | str | `ON` |
-| `label_off` | str | `OFF` |
+| `label_on` | str | `` |
+| `label_off` | str | `` |
 | `bit` | i16 | `-1` |
 
 ## `led`
@@ -122,7 +126,9 @@ A card that groups widgets: its fill (bg), its border (fg) and its corner radius
 | `tag` | variable |  |
 | `min` | f32 | `0.0` |
 | `max` | f32 | `100.0` |
-| `step` | f32 | `1.0` |
+| `step` | f32 | `0.0` |
+| `tag_low` | variable |  |
+| `orientation` | one of `horizontal` / `vertical` |  |
 
 ## `bar`
 
@@ -132,6 +138,7 @@ A card that groups widgets: its fill (bg), its border (fg) and its corner radius
 | `min` | f32 | `0.0` |
 | `max` | f32 | `100.0` |
 | `orientation` | one of `vertical` / `horizontal` |  |
+| `tag_low` | variable |  |
 
 ## `gauge`
 
@@ -145,6 +152,7 @@ A card that groups widgets: its fill (bg), its border (fg) and its corner radius
 | `cache_background` | bool | `True` |
 | `thickness` | i16 | `0` |
 | `needle` | bool | `True` |
+| `sections` | list |  |
 | `show_value` | bool | `True` |
 
 ## `image`
@@ -152,6 +160,9 @@ A card that groups widgets: its fill (bg), its border (fg) and its corner radius
 | Property | Type | Default |
 |---|---|---|
 | `src` | image_ref |  |
+| `tag` | variable |  |
+| `src_active` | image_ref |  |
+| `scale` | i16 |  |
 | `tint` | color |  |
 
 ## `nav`
@@ -170,6 +181,7 @@ A card that groups widgets: its fill (bg), its border (fg) and its corner radius
 | `color` | color |  |
 | `tag` | variable |  |
 | `src_active` | icon_ref |  |
+| `icon_active` | icon_ref |  |
 | `color_active` | color |  |
 
 ## `input`
@@ -190,11 +202,12 @@ A card that groups widgets: its fill (bg), its border (fg) and its corner radius
 | `series` | list |  |
 | `timespan_s` | i32 | `300` |
 | `sample_ms` | i32 | `1000` |
-| `autoscale` | bool | `True` |
+| `autoscale` | bool | `False` |
 | `min` | f32 |  |
 | `max` | f32 |  |
 | `grid` | bool | `True` |
-| `show_legend` | bool | `True` |
+| `show_legend` | bool | `False` |
+| `axis` | bool | `False` |
 | `scroll_mode` | bool | `True` |
 
 ## `alarm_table`
@@ -321,6 +334,7 @@ The selected option in a box with an arrow. A tap opens the list over the screen
 |---|---|---|
 | `tag` | variable |  |
 | `options` | str |  |
+| `direction` | one of `auto` / `down` / `up` | `auto` |
 | `font` | font_ref |  |
 
 ## `roller`
@@ -332,6 +346,7 @@ A drum of options; the middle row is the value. Drag it, or tap above or below t
 | `tag` | variable |  |
 | `options` | str |  |
 | `rows` | i16 | `3` |
+| `infinite` | bool | `False` |
 | `font` | font_ref |  |
 
 ## `spinbox`
@@ -369,6 +384,7 @@ A round knob: the track, the value as an arc in the accent and a handle at its e
 | `start_angle` | i16 | `135` |
 | `sweep` | i16 | `270` |
 | `thickness` | i16 | `0` |
+| `mode` | one of `normal` / `reverse` / `symmetrical` | `normal` |
 | `show_value` | bool | `True` |
 | `font` | font_ref |  |
 
@@ -379,6 +395,7 @@ Rows of cells. Each row is its `cells` text, the cells separated by a vertical b
 | Property | Type | Default |
 |---|---|---|
 | `header` | str |  |
+| `widths` | list |  |
 | `rows` | list |  |
 | `font` | font_ref |  |
 
@@ -444,6 +461,7 @@ A QR code of `text` (a web address, a WiFi login, a manual's link), as large as 
 | Property | Type | Default |
 |---|---|---|
 | `text` | str |  |
+| `kind` | one of `qr` / `code128` | `qr` |
 
 ## `scatter`
 
@@ -468,6 +486,9 @@ Pages (its children) switched by a swipe to the left or right, with dots under t
 |---|---|---|
 | `tag` | variable |  |
 | `active` | i16 | `0` |
+| `titles` | list |  |
+| `bar` | one of `top` / `bottom` | `top` |
+| `bar_height` | i16 | `40` |
 
 ## `window`
 
@@ -498,6 +519,7 @@ A month. The variable is a date written as YYYYMMDD (20261015); its day is drawn
 | Property | Type | Default |
 |---|---|---|
 | `tag` | variable |  |
+| `marks` | list |  |
 | `font` | font_ref |  |
 
 ## `textarea`
@@ -509,6 +531,9 @@ Text over several lines, wrapped at the widget's width (a new line in the text s
 | `text` | str |  |
 | `tag` | variable |  |
 | `editable` | bool | `False` |
+| `password` | bool | `False` |
+| `placeholder` | str |  |
+| `max_length` | i16 |  |
 | `align` | one of `left` / `center` / `right` | `left` |
 | `font` | font_ref |  |
 

@@ -8,6 +8,38 @@ Versions are plain numbers in the form `generation.feature.build`:
 the last field counts builds, the middle one grows with new
 capabilities, the first one practically never moves.
 
+## 1.24.000
+
+A new line: the runtimes are built again, so update the runtime of each
+device (over the network or over USB, as always -
+[Download to the board](deploy.md)).
+
+- **Search.** `Ctrl+Shift+F` looks for a text across the whole project -
+  variables and their uses, ST lines, screen and alarm texts - and a
+  double-click opens the place ([Editor](editor.md)).
+- **Watch.** A tab with your own list of variables, their live values
+  and a field that writes one; the list is saved with the project.
+- **Unsaved work after a crash.** The editor keeps a copy of unsaved
+  changes and offers it at the next start.
+- **Compare with device.** The Online menu lists what differs between
+  the project and the program a device runs
+  ([Online monitoring](online.md)).
+- **Export documentation.** The File menu writes the project as one
+  `.html` document: hardware, variables, programs and a picture of every
+  screen.
+- **RGB panels.** A display on the parallel RGB lines of an ESP32-S3
+  with PSRAM or an ESP32-P4 ([Supported hardware](hardware.md)).
+- **E-paper.** An e-paper display shows the project's screens in black
+  and white and is redrawn only when something changed; a board without
+  touch steps through the screens with two of its buttons.
+- **Round display on your own board.** The board page of a chip has a
+  round display option.
+- **Eight Elecrow boards in the catalog.** CrowPanel 1.28" and 2.1"
+  rotary (round), Advance 5" and 7", ESP32-P4 5" and 7", e-paper 2.13"
+  and 4.2" (each e-paper size twice, by its controller). These boards
+  were prepared from their documentation and checked at the desk; none
+  has been tried on the hardware yet.
+
 ## 1.23.000
 
 A new line: the runtimes are built again, so update the runtime of each

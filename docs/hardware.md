@@ -58,6 +58,30 @@ A catalog board that carries a display shows the same rows greyed: its
 name, controller, size, touch controller and the pins the display sits
 on. They are the board's and cannot be changed.
 
+**A round display.** For a round glass on a chip of your own, tick
+**round display** in the **Shape** row under the display's size. The
+editor then draws the screen as a circle, so nothing is placed in a
+corner the glass does not have. A catalog board with a round display
+says so itself.
+
+**RGB panels.** On an ESP32-S3 with PSRAM and on an ESP32-P4 a display
+can sit on the parallel RGB lines (16 colour lines, DE, PCLK, HSYNC,
+VSYNC). Such a display is described in a board file: `lcd: { bus: rgb }`
+with the pixel clock and the six timing numbers of the panel, the lines
+in the pinout. A controller that wants its settings over three wires
+first (an ST7701, for one) names those lines and the commands beside
+them.
+
+**E-paper.** An e-paper display shows the same screens as any other,
+drawn in black and white: what is lighter than middle grey is white,
+the rest black. The device redraws the paper only when something on the
+screen changed, and no more often than the board's refresh time - a few
+seconds, since the paper itself takes about that long. Put values that
+change slowly on such a screen; a trend or an animation is not for it.
+The canvas in the editor shows the screen in its colours. A board
+without touch names two of its buttons as **screen keys**: one steps to
+the screen before, the other to the next.
+
 **A MIPI-DSI panel of your own.** On a chip with a DSI output (the
 ESP32-P4) the controller list carries the MIPI-DSI controllers the editor
 knows - ILI9881C, JD9365, JD9165, EK79007 - and, last, **Own MIPI-DSI

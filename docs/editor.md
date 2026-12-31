@@ -219,6 +219,63 @@ adjustable from a screen without a rebuild.
 The difference from [online monitoring](online.md): TEST computes the
 values, ONLINE **reads them from the equipment**.
 
+## Search, Watch and the other tabs under the canvas
+
+Under the canvas, beside **Properties**, **Terminal** and **Messages**,
+sit two more tabs. Both open from the **View** menu.
+
+**Search** (`Ctrl+Shift+F`) looks for a text across the whole project.
+Type it, press Enter, and the rows list every place it was found:
+
+- the variables, by name and by comment,
+- every use of a variable whose name matches - a ladder network, an FBD
+  block, a screen element, an alarm,
+- the lines of the ST programs,
+- the texts on the screens and the alarm texts,
+- the program names.
+
+**whole word** leaves out the places where the text is only a part of a
+longer word. A double-click on a row opens the place. The list is the
+project as it stood when Enter was pressed; after an edit, search again.
+
+**Watch** is your own list of variables with their values. Type a
+variable's name into the field, or press **+ Add
+variable**; the row shows the variable, its type and its value, and the
+last column writes a value you type. The values are live in the
+simulation and [ONLINE](online.md); offline the list keeps the names.
+The list is saved with the project, so it is there the next time the
+project is opened.
+
+## Unsaved work after a crash
+
+While a project has unsaved changes, the editor keeps a copy of it once
+a minute in its own data folder. Your project file is not touched - Save
+stays your decision. The copy goes away when you save, when you open
+another project and when the editor closes the ordinary way.
+
+If the editor or the PC went down before a save, the next start shows
+**Unsaved work found** with the project's name and file:
+
+| Button | What it does |
+|:---|:---|
+| **Open it** | opens the unsaved work; save it to keep it |
+| **Later** | leaves the copy where it is and asks again at the next start |
+| **Discard** | removes the copy |
+
+## The project as a document
+
+**File > Export documentation** writes the project out as one `.html`
+file that a browser opens, prints or saves as a PDF. It carries:
+
+- the hardware and the buses with their settings,
+- the variables with their addresses,
+- the programs as text - a ladder or FBD program as the text it is built
+  from,
+- every screen as a picture with the list of its elements.
+
+A password, a key or a PIN of the project is never written into the
+document.
+
 ## Build (F7) and download (F5)
 
 **F7** only builds the project and reports the result. **F5** builds and

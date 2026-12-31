@@ -65,7 +65,7 @@
       "section": "Hardware",
       "order": 6,
       "file": "Hardware/index.md",
-      "bytes": 15916
+      "bytes": 17241
     },
     {
       "slug": "modules",
@@ -73,7 +73,7 @@
       "section": "Hardware",
       "order": 7,
       "file": "Hardware/modules.md",
-      "bytes": 13962
+      "bytes": 15321
     },
     {
       "slug": "node",
@@ -113,7 +113,7 @@
       "section": "Editor",
       "order": 12,
       "file": "Editor/editor.md",
-      "bytes": 15207
+      "bytes": 17538
     },
     {
       "slug": "editor-controls",
@@ -121,7 +121,7 @@
       "section": "Editor",
       "order": 13,
       "file": "Editor/editor-controls.md",
-      "bytes": 8227
+      "bytes": 8389
     },
     {
       "slug": "variables",
@@ -249,7 +249,7 @@
       "section": "Visualisation",
       "order": 29,
       "file": "Visualisation/widgets.md",
-      "bytes": 17095
+      "bytes": 17929
     },
     {
       "slug": "w-panel",
@@ -2745,7 +2745,7 @@
       "section": "Operation",
       "order": 341,
       "file": "Operation/online.md",
-      "bytes": 8010
+      "bytes": 9295
     },
     {
       "slug": "recipes",
@@ -2833,7 +2833,7 @@
       "section": "About",
       "order": 352,
       "file": "About/changelog.md",
-      "bytes": 149972
+      "bytes": 151693
     }
   ],
   "assets": [

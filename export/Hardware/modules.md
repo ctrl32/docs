@@ -135,10 +135,10 @@ the catalog boards built on it.
 | ESP32-S3-WROOM-1-N16 | 16 MB (quad) | - | Standard | LaskaKit ESP32-S3-DEVKit, S3 CAN setup, S3 SSD1963 setup |  |
 | ESP32-S3-WROOM-1-N16R16VA | 16 MB (quad) | 16 MB (octal) | Standard |  |  |
 | ESP32-S3-WROOM-1-N16R2 | 16 MB (quad) | 2 MB (quad) | - |  | octal PSRAM only |
-| ESP32-S3-WROOM-1-N16R8 | 16 MB | 8 MB (octal) | Standard | ESP32-S3-DevKitC-1 (N16R8), MaTouch Lite ESP32-S3 3.95", Makerfabs Energy Meter, Waveshare ESP32-S3 Knob 1.8", inoHMI32, inoHMI43, stepHMI32.4, stepHMI32.5 |  |
+| ESP32-S3-WROOM-1-N16R8 | 16 MB | 8 MB (octal) | Standard | ESP32-S3-DevKitC-1 (N16R8), Elecrow CrowPanel 1.28" Rotary, Elecrow CrowPanel 2.1" Rotary, Elecrow CrowPanel Advance 5", Elecrow CrowPanel Advance 7", MaTouch Lite ESP32-S3 3.95", Makerfabs Energy Meter, Waveshare ESP32-S3 Knob 1.8", inoHMI32, inoHMI43, stepHMI32.4, stepHMI32.5 |  |
 | ESP32-S3-WROOM-1-N8 | 8 MB (quad) | - | Standard | S3-DevKitC-1 WEBview setup |  |
 | ESP32-S3-WROOM-1-N8R2 | 8 MB (quad) | 2 MB (quad) | - |  | octal PSRAM only |
-| ESP32-S3-WROOM-1-N8R8 | 8 MB | 8 MB (octal) | Standard | Olimex ESP32-S3-DevKit-LiPo |  |
+| ESP32-S3-WROOM-1-N8R8 | 8 MB | 8 MB (octal) | Standard | Elecrow CrowPanel 2.13" E-paper (SSD1680), Elecrow CrowPanel 2.13" E-paper (V1.2), Elecrow CrowPanel 4.2" E-paper (SSD1683), Elecrow CrowPanel 4.2" E-paper (UC8276), Olimex ESP32-S3-DevKit-LiPo |  |
 | ESP32-S3-WROOM-1U-N16 | 16 MB (quad) | - | Standard |  | external antenna |
 | ESP32-S3-WROOM-1U-N16R16VA | 16 MB (quad) | 16 MB (octal) | Standard |  | external antenna |
 | ESP32-S3-WROOM-1U-N16R2 | 16 MB (quad) | 2 MB (quad) | - |  | octal PSRAM only; external antenna |
@@ -152,14 +152,25 @@ the catalog boards built on it.
 
 | Module | Flash | PSRAM | Size | Boards on it | Note |
 |:---|:---|:---|:---|:---|:---|
-| ESP32-P4NRW32 | 16 MB | 32 MB (hex) | Large | ESP32-P4-NANO, MaTouch ESP32-P4 7", Olimex ESP32-P4-DevKit, Olimex ESP32-P4-PC |  |
+| ESP32-P4NRW32 | 16 MB | 32 MB (hex) | Large | ESP32-P4-NANO, Elecrow CrowPanel P4 5", Elecrow CrowPanel P4 7", MaTouch ESP32-P4 7", Olimex ESP32-P4-DevKit, Olimex ESP32-P4-PC, ctrlCONTROLLER P4 |  |
 
 ## Boards
 
 | Board | Chip | Display | Ethernet | WiFi | CAN | RS485 | Size | Phone viewers |
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|
 | Adafruit HUZZAH32 Feather | ESP32 | - | - | yes | yes | yes | Compact | 2 |
+| ctrlCONTROLLER P4 | ESP32-P4 | - | yes | yes | yes | yes | Large | 2 |
 | DevKitC WEBview setup | ESP32 | - | - | yes | - | - | Compact | 2 |
+| Elecrow CrowPanel 1.28" Rotary | ESP32-S3 | 240 x 240 | - | yes | - | - | Standard | 2 |
+| Elecrow CrowPanel 2.1" Rotary | ESP32-S3 | 480 x 480 | - | yes | - | - | Standard | 2 |
+| Elecrow CrowPanel 2.13" E-paper (SSD1680) | ESP32-S3 | 122 x 250 | - | yes | - | - | Standard | 2 |
+| Elecrow CrowPanel 2.13" E-paper (V1.2) | ESP32-S3 | 122 x 250 | - | yes | - | - | Standard | 2 |
+| Elecrow CrowPanel 4.2" E-paper (SSD1683) | ESP32-S3 | 400 x 300 | - | yes | - | - | Standard | 2 |
+| Elecrow CrowPanel 4.2" E-paper (UC8276) | ESP32-S3 | 400 x 300 | - | yes | - | - | Standard | 2 |
+| Elecrow CrowPanel Advance 5" | ESP32-S3 | 800 x 480 | - | yes | - | - | Standard | 2 |
+| Elecrow CrowPanel Advance 7" | ESP32-S3 | 800 x 480 | - | yes | - | - | Standard | 2 |
+| Elecrow CrowPanel P4 5" | ESP32-P4 | 800 x 480 | - | yes | - | - | Large | 2 |
+| Elecrow CrowPanel P4 7" | ESP32-P4 | 1024 x 600 | - | yes | yes | yes | Large | 2 |
 | ESP32-DevKitC V4 | ESP32 | - | - | yes | yes | yes | Compact | 2 |
 | ESP32-P4-NANO | ESP32-P4 | 800 x 1280 | yes | yes | - | - | Large | 2 |
 | ESP32-S3-DevKitC-1 (N16R8) | ESP32-S3 | - | - | yes | yes | yes | Standard | 2 |

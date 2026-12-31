@@ -29,6 +29,7 @@ does on each kind of canvas.
 | `Ctrl+O` | open project |
 | `Ctrl+S` | save |
 | `Ctrl+Shift+S` | save as |
+| `Ctrl+Shift+F` | search the whole project |
 | `Ctrl+Z` / `Ctrl+Y` | undo / redo — unlimited, across every editor (canvas, ladder, FBD, variables); the Edit menu shows how many steps each way |
 | `F1` | the help page of what is selected — a block, a widget, a vision block, else the page in front |
 | `F7` | build — compile and report, touch nothing |
@@ -51,12 +52,12 @@ inside a name edits the name, not the screen.
 
 | Menu | What lives there |
 |:---|:---|
-| **File** | New (`Ctrl+N`), Open (`Ctrl+O`), **Examples** (every shipped example and tutorial, one click), Save (`Ctrl+S`), Save as (`Ctrl+Shift+S`), Download to panel (`F5`), Exit |
+| **File** | New (`Ctrl+N`), Open (`Ctrl+O`), **Examples** (every shipped example and tutorial, one click), Save (`Ctrl+S`), Save as (`Ctrl+Shift+S`), Export documentation, Download to panel (`F5`), Exit |
 | **Edit** | Undo / Redo, each with its step count |
-| **View** | Language |
+| **View** | Language, and the tabs under the canvas: Messages, Search (`Ctrl+Shift+F`), Watch |
 | **Project** | Add device — the same list the tree's right-click offers |
 | **Build** | Compile (`F7`) |
-| **Online** | Download to panel (`F5`), Find devices, Scope, Force, **Simulation** start/stop |
+| **Online** | Download to panel (`F5`), Find devices, Compare with device, Scope, Force, **Simulation** start/stop |
 | **Debug** | Pause and single-cycle Step — enabled while a simulation runs |
 | **Tools** | Device library (the Modbus, CAN EDS and EtherCAT ESI catalogues) |
 | **Window** | Close all tabs, Reset layout — the cure for a panel dragged somewhere unrecoverable |

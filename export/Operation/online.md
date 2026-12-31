@@ -156,6 +156,32 @@ a line, the arrow keys up and down bring earlier lines back, and `Ctrl+C`
 (with no text selected) or the **^C** button stops what runs - the same
 keys work in a Linux device's shell.
 
+## Compare with device
+
+**Online > Compare with device** answers one question: is the program
+in the device the one on the desk, and if not, what differs. The editor
+builds the project the way a download builds it and asks the device
+which program it runs.
+
+- **The device runs this program** - nothing differs.
+- **The device runs another program** - when the device answers on the
+  network, the editor reads the program back from it and lists the
+  differences in a table: the part (project, variables, programs,
+  screens, alarms), where, the value in the project and the value in the
+  device. A thing only one side has reads *present* on that side and
+  *missing* on the other.
+- Over USB alone the device only says which program it runs, so the
+  window says *the same* or *another* and cannot list more. Type the
+  device's address into the port field of the toolbar to get the list.
+
+The comparison is of what runs, not of how the project was typed: a
+comment or a rearranged line that builds to the same program is no
+difference. **Compare again** repeats it after a change or a download.
+
+The **Watch** tab under the canvas ([Editor](/docs/editor-overview/editor/)) keeps your own
+list of variables beside whatever page is open; it stays filled while
+the editor is ONLINE.
+
 ## Writing values (force)
 
 The board can hold a value against the program — for checking wiring or
